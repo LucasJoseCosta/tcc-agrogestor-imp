@@ -1,0 +1,56 @@
+﻿<Window x:Class="AgroGestorWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AgroGestorWPF"
+        xmlns:ScottPlot="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+        mc:Ignorable="d"
+        Title="AgroGestor - Análise de Safra (C#/WPF)" Height="700" Width="1000"
+        Background="#2B2B2B">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Column="0" Grid.Row="0" Background="#3C3C3C" CornerRadius="5" Padding="10">
+            <StackPanel>
+                <Label Content="Filtros de Análise" FontSize="16" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+
+                <Button x:Name="SelectFileButton" Content="Selecionar Arquivo CSV" Margin="0,10,0,0" Click="SelectFileButton_Click"/>
+                <TextBlock x:Name="FileNameLabel" Text="Nenhum arquivo selecionado." Foreground="Gray" Margin="0,5,0,0" TextWrapping="Wrap"/>
+
+                <Label Content="Data Início:" Foreground="White" Margin="0,10,0,0"/>
+                <DatePicker x:Name="StartDatePicker"/>
+
+                <Label Content="Data Fim:" Foreground="White" Margin="0,10,0,0"/>
+                <DatePicker x:Name="EndDatePicker"/>
+
+                <Button x:Name="ProcessButton" Content="Filtrar e Processar" Margin="0,20,0,0" Click="ProcessButton_Click"/>
+                <ProgressBar x:Name="MainProgressBar" Height="10" Margin="0,10,0,0" IsIndeterminate="False"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Column="1" Grid.Row="0" Margin="10,0,0,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="2*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Background="#3C3C3C" CornerRadius="5">
+                <ScottPlot:WpfPlot x:Name="WpfPlot1"/>
+            </Border>
+            <Border Grid.Row="1" Background="#3C3C3C" CornerRadius="5" Margin="0,10,0,0">
+                <TextBox x:Name="ResultTextBox" IsReadOnly="True" VerticalScrollBarVisibility="Auto" Background="#2B2B2B" Foreground="White" BorderThickness="0" TextWrapping="Wrap" Padding="5"/>
+            </Border>
+        </Grid>
+
+        <Border Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="1" Background="#3C3C3C" CornerRadius="5" Margin="0,10,0,0" Padding="10">
+            <TextBlock x:Name="StatusLabel" Text="Pronto para processar. Selecione um arquivo." Foreground="White"/>
+        </Border>
+    </Grid>
+</Window>
