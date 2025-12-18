@@ -1,0 +1,55 @@
+/* src/index.css */
+
+:root {
+  /* Define as cores do "tema" para combinar com os outros apps */
+  --cor-fundo: #2B2B2B;
+  --cor-fundo-secundario: #3C3C3C;
+  --cor-texto-principal: #E0E0E0;
+  --cor-texto-titulo: #FFFFFF;
+  --cor-azul-botao: #3498DB;
+  --cor-borda: #555555;
+  --cor-verde: #00C49F;
+  --cor-vermelho: #FF8042;
+}
+
+/* Aplica o tema escuro ao corpo da página */
+html, body, #root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+               Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  margin: 0;
+  padding: 0; /* Remove o padding que colocamos antes */
+  height: 100vh; /* Ocupa a altura total */
+  box-sizing: border-box;
+  overflow: hidden; /* Impede o scroll da página inteira */
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--cor-texto-titulo);
+  font-weight: 500;
+}
+
+/* Botão (para ficar igual ao do C# e Python) */
+button {
+  background-color: var(--cor-azul-botao);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #2980b9; /* Azul mais escuro no hover */
+}
+
+/* Linha horizontal */
+hr {
+  border: 0;
+  border-top: 1px solid var(--cor-borda);
+  margin: 20px 0;
+}

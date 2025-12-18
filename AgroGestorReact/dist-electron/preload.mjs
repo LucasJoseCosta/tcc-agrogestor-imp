@@ -1,0 +1,1 @@
+"use strict";const e=require("electron"),o={selecionarArquivo:()=>e.ipcRenderer.invoke("dialog:abrirArquivo"),processarCSV:r=>e.ipcRenderer.invoke("processar:csv",r)};e.contextBridge.exposeInMainWorld("electronAPI",o);
