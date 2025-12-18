@@ -1,0 +1,10 @@
+"filename", "language", "XML", "TypeScript JSX", "TypeScript", "PostCSS", "comment", "blank", "total"
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\electron\electron-env.d.ts", "TypeScript", 0, 0, 9, 0, 16, 3, 28
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\electron\main.ts", "TypeScript", 0, 0, 66, 0, 21, 19, 106
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\electron\preload.ts", "TypeScript", 0, 0, 7, 0, 7, 4, 18
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\electron\processador.ts", "TypeScript", 0, 0, 99, 0, 19, 18, 136
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\src\App.css", "PostCSS", 0, 0, 0, 79, 10, 14, 103
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\src\App.tsx", "TypeScript JSX", 0, 150, 0, 0, 16, 34, 200
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\src\assets\react.svg", "XML", 1, 0, 0, 0, 0, 0, 1
+"c:\Users\lucjo\OneDrive\Área de Trabalho\Tarefa TCC\TCC Contagem de linhas\React\src\components\GraficoDespesas.tsx", "TypeScript JSX", 0, 62, 0, 0, 6, 9, 77
+"Total", "-", 1, 212, 181, 79, 95, 101, 669
