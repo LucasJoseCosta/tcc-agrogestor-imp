@@ -1,0 +1,1001 @@
+safra_id;cultura_nome;cultura_area_hectares;lancamento_id;lancamento_data;lancamento_tipo;lancamento_categoria;lancamento_descricao;lancamento_valor
+2024-2025;Trigo Tremez;25.0;1;2024-10-23;despesa;Manutencao;Despesa genérica para Manutencao;2599.87
+2024-2025;Milho Safrinha;30.0;2;2024-12-25;despesa;Insumos;Despesa genérica para Insumos;4750.38
+2024-2025;Soja TMG 7062;50.5;3;2024-10-08;despesa;Manutencao;Despesa genérica para Manutencao;156.45
+2024-2025;Soja TMG 7062;50.5;4;2024-12-31;despesa;Manutencao;Despesa genérica para Manutencao;2507.83
+2024-2025;Soja TMG 7062;50.5;5;2025-04-06;receita;Venda Cooperativa;Receita de Soja TMG 7062;69304.92
+2024-2025;Soja TMG 7062;50.5;6;2025-02-07;receita;Venda Cooperativa;Receita de Soja TMG 7062;87636.33
+2024-2025;Trigo Tremez;25.0;7;2025-06-18;despesa;Manutencao;Despesa genérica para Manutencao;980.19
+2024-2025;Milho Safrinha;30.0;8;2025-02-18;receita;Venda Cooperativa;Receita de Milho Safrinha;83562.32
+2024-2025;Milho Safrinha;30.0;9;2024-08-04;receita;Venda Cooperativa;Receita de Milho Safrinha;18619.49
+2024-2025;Trigo Tremez;25.0;10;2024-12-18;despesa;Combustivel;Despesa genérica para Combustivel;2332.46
+2024-2025;Milho Safrinha;30.0;11;2024-12-19;despesa;Combustivel;Despesa genérica para Combustivel;1574.04
+2024-2025;Soja TMG 7062;50.5;12;2024-08-09;despesa;Combustivel;Despesa genérica para Combustivel;3715.07
+2024-2025;Trigo Tremez;25.0;13;2024-11-01;despesa;Combustivel;Despesa genérica para Combustivel;1927.74
+2024-2025;Trigo Tremez;25.0;14;2024-08-04;receita;Venda Cooperativa;Receita de Trigo Tremez;73545.37
+2024-2025;Soja TMG 7062;50.5;15;2025-05-07;despesa;Manutencao;Despesa genérica para Manutencao;4234.34
+2024-2025;Milho Safrinha;30.0;16;2025-06-21;receita;Venda Cooperativa;Receita de Milho Safrinha;33387.37
+2024-2025;Trigo Tremez;25.0;17;2025-06-22;despesa;Combustivel;Despesa genérica para Combustivel;1348.91
+2024-2025;Milho Safrinha;30.0;18;2024-10-24;despesa;Insumos;Despesa genérica para Insumos;2921.49
+2024-2025;Milho Safrinha;30.0;19;2025-07-06;despesa;Manutencao;Despesa genérica para Manutencao;2385.66
+2024-2025;Soja TMG 7062;50.5;20;2025-03-08;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2659.03
+2024-2025;Milho Safrinha;30.0;21;2025-03-31;receita;Venda Cooperativa;Receita de Milho Safrinha;70105.15
+2024-2025;Milho Safrinha;30.0;22;2025-05-08;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3977.97
+2024-2025;Soja TMG 7062;50.5;23;2024-11-28;despesa;Insumos;Despesa genérica para Insumos;1610.91
+2024-2025;Soja TMG 7062;50.5;24;2024-10-26;despesa;Combustivel;Despesa genérica para Combustivel;259.19
+2024-2025;Soja TMG 7062;50.5;25;2025-01-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2829.77
+2024-2025;Trigo Tremez;25.0;26;2024-09-22;receita;Venda Cooperativa;Receita de Trigo Tremez;44113.13
+2024-2025;Trigo Tremez;25.0;27;2025-01-12;receita;Venda Direta;Receita de Trigo Tremez;84333.65
+2024-2025;Trigo Tremez;25.0;28;2025-02-15;despesa;Combustivel;Despesa genérica para Combustivel;2711.89
+2024-2025;Milho Safrinha;30.0;29;2024-10-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;970.36
+2024-2025;Milho Safrinha;30.0;30;2025-03-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1336.22
+2024-2025;Milho Safrinha;30.0;31;2025-05-23;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4192.8
+2024-2025;Soja TMG 7062;50.5;32;2024-08-01;receita;Venda Cooperativa;Receita de Soja TMG 7062;11199.85
+2024-2025;Milho Safrinha;30.0;33;2025-07-16;receita;Venda Direta;Receita de Milho Safrinha;144144.63
+2024-2025;Milho Safrinha;30.0;34;2025-03-29;despesa;Insumos;Despesa genérica para Insumos;541.65
+2024-2025;Soja TMG 7062;50.5;35;2025-06-10;receita;Venda Cooperativa;Receita de Soja TMG 7062;61115.78
+2024-2025;Trigo Tremez;25.0;36;2025-02-19;despesa;Impostos;Despesa genérica para Impostos;3005.8
+2024-2025;Trigo Tremez;25.0;37;2024-11-25;receita;Venda Cooperativa;Receita de Trigo Tremez;113432.2
+2024-2025;Trigo Tremez;25.0;38;2024-09-10;despesa;Insumos;Despesa genérica para Insumos;3243.43
+2024-2025;Soja TMG 7062;50.5;39;2025-03-18;despesa;Manutencao;Despesa genérica para Manutencao;949.92
+2024-2025;Trigo Tremez;25.0;40;2025-05-06;despesa;Combustivel;Despesa genérica para Combustivel;3447.91
+2024-2025;Trigo Tremez;25.0;41;2024-11-14;receita;Venda Direta;Receita de Trigo Tremez;131714.38
+2024-2025;Soja TMG 7062;50.5;42;2025-05-24;despesa;Impostos;Despesa genérica para Impostos;1796.06
+2024-2025;Trigo Tremez;25.0;43;2024-10-28;receita;Venda Cooperativa;Receita de Trigo Tremez;27329.85
+2024-2025;Milho Safrinha;30.0;44;2025-03-14;despesa;Combustivel;Despesa genérica para Combustivel;1224.17
+2024-2025;Trigo Tremez;25.0;45;2025-04-12;despesa;Impostos;Despesa genérica para Impostos;2810.11
+2024-2025;Trigo Tremez;25.0;46;2025-04-16;despesa;Manutencao;Despesa genérica para Manutencao;2643.91
+2024-2025;Milho Safrinha;30.0;47;2024-12-16;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3544.99
+2024-2025;Milho Safrinha;30.0;48;2025-02-12;despesa;Impostos;Despesa genérica para Impostos;3278.96
+2024-2025;Soja TMG 7062;50.5;49;2025-01-12;despesa;Manutencao;Despesa genérica para Manutencao;2421.09
+2024-2025;Soja TMG 7062;50.5;50;2025-01-16;despesa;Manutencao;Despesa genérica para Manutencao;3357.04
+2024-2025;Soja TMG 7062;50.5;51;2024-09-20;despesa;Insumos;Despesa genérica para Insumos;4235.61
+2024-2025;Trigo Tremez;25.0;52;2024-08-08;despesa;Insumos;Despesa genérica para Insumos;2692.36
+2024-2025;Milho Safrinha;30.0;53;2025-04-19;despesa;Insumos;Despesa genérica para Insumos;1058.03
+2024-2025;Trigo Tremez;25.0;54;2025-01-10;despesa;Manutencao;Despesa genérica para Manutencao;1653.87
+2024-2025;Soja TMG 7062;50.5;55;2025-07-24;receita;Venda Direta;Receita de Soja TMG 7062;140184.46
+2024-2025;Milho Safrinha;30.0;56;2024-09-29;despesa;Impostos;Despesa genérica para Impostos;110.89
+2024-2025;Milho Safrinha;30.0;57;2024-11-04;despesa;Combustivel;Despesa genérica para Combustivel;1420.54
+2024-2025;Milho Safrinha;30.0;58;2024-12-08;despesa;Impostos;Despesa genérica para Impostos;2823.09
+2024-2025;Milho Safrinha;30.0;59;2025-04-17;despesa;Mao de Obra;Despesa genérica para Mao de Obra;267.27
+2024-2025;Soja TMG 7062;50.5;60;2024-10-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2649.22
+2024-2025;Trigo Tremez;25.0;61;2025-06-19;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3555.54
+2024-2025;Trigo Tremez;25.0;62;2024-12-09;receita;Venda Direta;Receita de Trigo Tremez;94972.26
+2024-2025;Milho Safrinha;30.0;63;2024-08-26;despesa;Insumos;Despesa genérica para Insumos;1749.15
+2024-2025;Soja TMG 7062;50.5;64;2024-09-01;despesa;Insumos;Despesa genérica para Insumos;2353.93
+2024-2025;Soja TMG 7062;50.5;65;2024-10-30;despesa;Impostos;Despesa genérica para Impostos;337.31
+2024-2025;Trigo Tremez;25.0;66;2024-11-11;receita;Venda Cooperativa;Receita de Trigo Tremez;10465.76
+2024-2025;Trigo Tremez;25.0;67;2025-02-13;despesa;Insumos;Despesa genérica para Insumos;1554.06
+2024-2025;Soja TMG 7062;50.5;68;2025-01-13;despesa;Insumos;Despesa genérica para Insumos;772.36
+2024-2025;Soja TMG 7062;50.5;69;2025-03-25;despesa;Impostos;Despesa genérica para Impostos;3084.81
+2024-2025;Milho Safrinha;30.0;70;2025-04-23;despesa;Insumos;Despesa genérica para Insumos;4523.84
+2024-2025;Trigo Tremez;25.0;71;2024-09-30;receita;Venda Cooperativa;Receita de Trigo Tremez;71402.29
+2024-2025;Trigo Tremez;25.0;72;2025-03-24;receita;Venda Direta;Receita de Trigo Tremez;69602.25
+2024-2025;Trigo Tremez;25.0;73;2024-08-07;despesa;Insumos;Despesa genérica para Insumos;2023.77
+2024-2025;Milho Safrinha;30.0;74;2025-03-24;despesa;Impostos;Despesa genérica para Impostos;2800.04
+2024-2025;Trigo Tremez;25.0;75;2024-08-11;despesa;Impostos;Despesa genérica para Impostos;4623.06
+2024-2025;Soja TMG 7062;50.5;76;2024-11-24;receita;Venda Direta;Receita de Soja TMG 7062;30171.84
+2024-2025;Trigo Tremez;25.0;77;2025-06-20;despesa;Mao de Obra;Despesa genérica para Mao de Obra;544.41
+2024-2025;Soja TMG 7062;50.5;78;2025-01-20;despesa;Manutencao;Despesa genérica para Manutencao;1230.89
+2024-2025;Trigo Tremez;25.0;79;2024-10-13;receita;Venda Direta;Receita de Trigo Tremez;103134.87
+2024-2025;Milho Safrinha;30.0;80;2024-12-25;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1179.37
+2024-2025;Milho Safrinha;30.0;81;2025-06-13;receita;Venda Cooperativa;Receita de Milho Safrinha;118806.51
+2024-2025;Milho Safrinha;30.0;82;2025-02-19;despesa;Insumos;Despesa genérica para Insumos;3278.1
+2024-2025;Soja TMG 7062;50.5;83;2025-06-13;receita;Venda Cooperativa;Receita de Soja TMG 7062;84690.35
+2024-2025;Trigo Tremez;25.0;84;2025-02-26;despesa;Insumos;Despesa genérica para Insumos;2485.07
+2024-2025;Soja TMG 7062;50.5;85;2025-03-31;receita;Venda Direta;Receita de Soja TMG 7062;137494.86
+2024-2025;Milho Safrinha;30.0;86;2024-10-12;receita;Venda Direta;Receita de Milho Safrinha;28398.28
+2024-2025;Milho Safrinha;30.0;87;2024-08-12;despesa;Insumos;Despesa genérica para Insumos;841.78
+2024-2025;Soja TMG 7062;50.5;88;2025-05-13;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3953.36
+2024-2025;Milho Safrinha;30.0;89;2024-09-11;receita;Venda Direta;Receita de Milho Safrinha;29082.25
+2024-2025;Milho Safrinha;30.0;90;2025-03-30;receita;Venda Cooperativa;Receita de Milho Safrinha;22607.35
+2024-2025;Milho Safrinha;30.0;91;2025-02-25;despesa;Combustivel;Despesa genérica para Combustivel;4706.1
+2024-2025;Milho Safrinha;30.0;92;2025-04-06;receita;Venda Cooperativa;Receita de Milho Safrinha;66728.96
+2024-2025;Milho Safrinha;30.0;93;2024-12-29;despesa;Combustivel;Despesa genérica para Combustivel;2607.19
+2024-2025;Trigo Tremez;25.0;94;2025-02-03;despesa;Combustivel;Despesa genérica para Combustivel;708.73
+2024-2025;Milho Safrinha;30.0;95;2025-05-07;despesa;Manutencao;Despesa genérica para Manutencao;2006.57
+2024-2025;Trigo Tremez;25.0;96;2025-04-16;despesa;Insumos;Despesa genérica para Insumos;4539.68
+2024-2025;Soja TMG 7062;50.5;97;2025-02-04;despesa;Manutencao;Despesa genérica para Manutencao;852.6
+2024-2025;Trigo Tremez;25.0;98;2024-11-30;despesa;Combustivel;Despesa genérica para Combustivel;3259.72
+2024-2025;Soja TMG 7062;50.5;99;2024-08-02;despesa;Manutencao;Despesa genérica para Manutencao;2409.07
+2024-2025;Trigo Tremez;25.0;100;2025-01-28;receita;Venda Cooperativa;Receita de Trigo Tremez;73333.97
+2024-2025;Milho Safrinha;30.0;101;2025-07-21;despesa;Combustivel;Despesa genérica para Combustivel;4672.18
+2024-2025;Soja TMG 7062;50.5;102;2025-07-30;receita;Venda Direta;Receita de Soja TMG 7062;13817.04
+2024-2025;Trigo Tremez;25.0;103;2024-11-09;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3275.85
+2024-2025;Soja TMG 7062;50.5;104;2025-03-09;despesa;Insumos;Despesa genérica para Insumos;1412.54
+2024-2025;Soja TMG 7062;50.5;105;2024-08-17;despesa;Manutencao;Despesa genérica para Manutencao;4139.65
+2024-2025;Milho Safrinha;30.0;106;2024-09-09;despesa;Insumos;Despesa genérica para Insumos;1477.95
+2024-2025;Milho Safrinha;30.0;107;2025-01-12;despesa;Impostos;Despesa genérica para Impostos;677.87
+2024-2025;Trigo Tremez;25.0;108;2025-05-02;despesa;Manutencao;Despesa genérica para Manutencao;3435.85
+2024-2025;Milho Safrinha;30.0;109;2025-03-02;receita;Venda Cooperativa;Receita de Milho Safrinha;27139.09
+2024-2025;Trigo Tremez;25.0;110;2025-05-17;despesa;Impostos;Despesa genérica para Impostos;1675.21
+2024-2025;Milho Safrinha;30.0;111;2024-11-25;receita;Venda Direta;Receita de Milho Safrinha;28383.93
+2024-2025;Milho Safrinha;30.0;112;2024-08-10;receita;Venda Direta;Receita de Milho Safrinha;66788.3
+2024-2025;Trigo Tremez;25.0;113;2025-03-05;receita;Venda Direta;Receita de Trigo Tremez;104720.88
+2024-2025;Milho Safrinha;30.0;114;2024-09-30;despesa;Insumos;Despesa genérica para Insumos;524.19
+2024-2025;Trigo Tremez;25.0;115;2024-10-23;receita;Venda Direta;Receita de Trigo Tremez;29596.22
+2024-2025;Milho Safrinha;30.0;116;2025-02-03;receita;Venda Cooperativa;Receita de Milho Safrinha;97158.73
+2024-2025;Soja TMG 7062;50.5;117;2025-03-31;despesa;Manutencao;Despesa genérica para Manutencao;3279.03
+2024-2025;Soja TMG 7062;50.5;118;2024-10-24;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1692.51
+2024-2025;Milho Safrinha;30.0;119;2025-05-10;despesa;Insumos;Despesa genérica para Insumos;2831.77
+2024-2025;Trigo Tremez;25.0;120;2025-06-16;despesa;Insumos;Despesa genérica para Insumos;3588.94
+2024-2025;Soja TMG 7062;50.5;121;2024-12-11;receita;Venda Cooperativa;Receita de Soja TMG 7062;110406.99
+2024-2025;Soja TMG 7062;50.5;122;2025-02-28;despesa;Impostos;Despesa genérica para Impostos;3547.76
+2024-2025;Milho Safrinha;30.0;123;2025-04-18;despesa;Impostos;Despesa genérica para Impostos;178.02
+2024-2025;Trigo Tremez;25.0;124;2024-11-22;despesa;Insumos;Despesa genérica para Insumos;2815.42
+2024-2025;Milho Safrinha;30.0;125;2024-09-09;despesa;Insumos;Despesa genérica para Insumos;1583.43
+2024-2025;Milho Safrinha;30.0;126;2025-02-19;despesa;Insumos;Despesa genérica para Insumos;2534.59
+2024-2025;Trigo Tremez;25.0;127;2025-06-18;despesa;Insumos;Despesa genérica para Insumos;3054.46
+2024-2025;Trigo Tremez;25.0;128;2025-07-28;despesa;Combustivel;Despesa genérica para Combustivel;3308.85
+2024-2025;Milho Safrinha;30.0;129;2024-12-19;despesa;Impostos;Despesa genérica para Impostos;4817.64
+2024-2025;Trigo Tremez;25.0;130;2024-10-07;receita;Venda Cooperativa;Receita de Trigo Tremez;81429.56
+2024-2025;Milho Safrinha;30.0;131;2024-12-02;despesa;Impostos;Despesa genérica para Impostos;1732.46
+2024-2025;Milho Safrinha;30.0;132;2024-11-05;despesa;Manutencao;Despesa genérica para Manutencao;2964.89
+2024-2025;Trigo Tremez;25.0;133;2024-08-18;despesa;Impostos;Despesa genérica para Impostos;3985.34
+2024-2025;Soja TMG 7062;50.5;134;2024-12-13;despesa;Combustivel;Despesa genérica para Combustivel;4753.15
+2024-2025;Milho Safrinha;30.0;135;2024-08-07;despesa;Manutencao;Despesa genérica para Manutencao;3645.12
+2024-2025;Milho Safrinha;30.0;136;2025-04-30;receita;Venda Direta;Receita de Milho Safrinha;54911.6
+2024-2025;Milho Safrinha;30.0;137;2024-11-23;despesa;Insumos;Despesa genérica para Insumos;4800.74
+2024-2025;Trigo Tremez;25.0;138;2025-04-05;despesa;Manutencao;Despesa genérica para Manutencao;766.57
+2024-2025;Milho Safrinha;30.0;139;2025-05-07;despesa;Insumos;Despesa genérica para Insumos;4530.06
+2024-2025;Trigo Tremez;25.0;140;2025-03-29;receita;Venda Cooperativa;Receita de Trigo Tremez;62809.09
+2024-2025;Milho Safrinha;30.0;141;2025-01-30;despesa;Insumos;Despesa genérica para Insumos;2463.93
+2024-2025;Milho Safrinha;30.0;142;2025-07-31;despesa;Impostos;Despesa genérica para Impostos;3792.35
+2024-2025;Milho Safrinha;30.0;143;2024-12-12;receita;Venda Cooperativa;Receita de Milho Safrinha;85671.48
+2024-2025;Trigo Tremez;25.0;144;2024-08-29;receita;Venda Direta;Receita de Trigo Tremez;82328.62
+2024-2025;Trigo Tremez;25.0;145;2025-02-14;despesa;Manutencao;Despesa genérica para Manutencao;4278.98
+2024-2025;Milho Safrinha;30.0;146;2025-03-17;despesa;Combustivel;Despesa genérica para Combustivel;4845.03
+2024-2025;Trigo Tremez;25.0;147;2025-07-30;receita;Venda Cooperativa;Receita de Trigo Tremez;100369.23
+2024-2025;Soja TMG 7062;50.5;148;2025-06-18;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2350.78
+2024-2025;Milho Safrinha;30.0;149;2025-03-12;despesa;Combustivel;Despesa genérica para Combustivel;2472.51
+2024-2025;Soja TMG 7062;50.5;150;2024-12-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3220.89
+2024-2025;Milho Safrinha;30.0;151;2025-07-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;430.52
+2024-2025;Soja TMG 7062;50.5;152;2024-08-17;receita;Venda Direta;Receita de Soja TMG 7062;12530.42
+2024-2025;Trigo Tremez;25.0;153;2025-07-12;despesa;Impostos;Despesa genérica para Impostos;1056.21
+2024-2025;Soja TMG 7062;50.5;154;2025-06-01;despesa;Impostos;Despesa genérica para Impostos;3475.64
+2024-2025;Soja TMG 7062;50.5;155;2025-02-16;despesa;Insumos;Despesa genérica para Insumos;1871.11
+2024-2025;Trigo Tremez;25.0;156;2025-07-18;receita;Venda Direta;Receita de Trigo Tremez;23803.55
+2024-2025;Trigo Tremez;25.0;157;2025-02-02;despesa;Impostos;Despesa genérica para Impostos;1198.71
+2024-2025;Soja TMG 7062;50.5;158;2024-08-11;despesa;Manutencao;Despesa genérica para Manutencao;3005.62
+2024-2025;Milho Safrinha;30.0;159;2025-06-08;receita;Venda Cooperativa;Receita de Milho Safrinha;10896.97
+2024-2025;Milho Safrinha;30.0;160;2025-07-25;despesa;Insumos;Despesa genérica para Insumos;3926.11
+2024-2025;Milho Safrinha;30.0;161;2024-08-03;despesa;Manutencao;Despesa genérica para Manutencao;1687.77
+2024-2025;Trigo Tremez;25.0;162;2024-12-06;despesa;Insumos;Despesa genérica para Insumos;1763.71
+2024-2025;Soja TMG 7062;50.5;163;2024-12-21;despesa;Manutencao;Despesa genérica para Manutencao;720.49
+2024-2025;Soja TMG 7062;50.5;164;2025-01-27;receita;Venda Direta;Receita de Soja TMG 7062;109660.52
+2024-2025;Milho Safrinha;30.0;165;2024-09-05;despesa;Impostos;Despesa genérica para Impostos;2093.01
+2024-2025;Milho Safrinha;30.0;166;2025-07-02;receita;Venda Cooperativa;Receita de Milho Safrinha;77758.88
+2024-2025;Trigo Tremez;25.0;167;2025-01-21;despesa;Manutencao;Despesa genérica para Manutencao;4522.4
+2024-2025;Trigo Tremez;25.0;168;2025-03-13;despesa;Impostos;Despesa genérica para Impostos;2124.8
+2024-2025;Milho Safrinha;30.0;169;2024-11-30;despesa;Manutencao;Despesa genérica para Manutencao;1060.88
+2024-2025;Milho Safrinha;30.0;170;2025-02-26;despesa;Combustivel;Despesa genérica para Combustivel;1551.79
+2024-2025;Trigo Tremez;25.0;171;2025-07-11;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4932.08
+2024-2025;Soja TMG 7062;50.5;172;2025-04-13;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1979.17
+2024-2025;Milho Safrinha;30.0;173;2025-04-30;receita;Venda Cooperativa;Receita de Milho Safrinha;121381.42
+2024-2025;Soja TMG 7062;50.5;174;2025-04-26;receita;Venda Direta;Receita de Soja TMG 7062;20682.66
+2024-2025;Trigo Tremez;25.0;175;2025-06-20;receita;Venda Direta;Receita de Trigo Tremez;100704.3
+2024-2025;Soja TMG 7062;50.5;176;2025-01-02;receita;Venda Cooperativa;Receita de Soja TMG 7062;13356.76
+2024-2025;Milho Safrinha;30.0;177;2025-06-29;receita;Venda Direta;Receita de Milho Safrinha;124189.07
+2024-2025;Milho Safrinha;30.0;178;2024-08-15;despesa;Combustivel;Despesa genérica para Combustivel;3795.68
+2024-2025;Milho Safrinha;30.0;179;2025-03-04;receita;Venda Direta;Receita de Milho Safrinha;19951.38
+2024-2025;Milho Safrinha;30.0;180;2024-11-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4139.5
+2024-2025;Soja TMG 7062;50.5;181;2025-02-18;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4158.75
+2024-2025;Milho Safrinha;30.0;182;2025-04-24;despesa;Combustivel;Despesa genérica para Combustivel;452.01
+2024-2025;Milho Safrinha;30.0;183;2024-08-04;receita;Venda Cooperativa;Receita de Milho Safrinha;72094.88
+2024-2025;Milho Safrinha;30.0;184;2024-09-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1217.29
+2024-2025;Trigo Tremez;25.0;185;2024-11-12;despesa;Combustivel;Despesa genérica para Combustivel;3479.75
+2024-2025;Trigo Tremez;25.0;186;2025-03-19;despesa;Impostos;Despesa genérica para Impostos;3659.25
+2024-2025;Milho Safrinha;30.0;187;2024-11-29;despesa;Manutencao;Despesa genérica para Manutencao;124.58
+2024-2025;Soja TMG 7062;50.5;188;2024-09-09;despesa;Manutencao;Despesa genérica para Manutencao;221.2
+2024-2025;Soja TMG 7062;50.5;189;2025-03-26;despesa;Impostos;Despesa genérica para Impostos;3514.56
+2024-2025;Soja TMG 7062;50.5;190;2025-06-01;despesa;Manutencao;Despesa genérica para Manutencao;423.99
+2024-2025;Milho Safrinha;30.0;191;2024-11-16;despesa;Impostos;Despesa genérica para Impostos;2939.5
+2024-2025;Milho Safrinha;30.0;192;2025-03-05;despesa;Insumos;Despesa genérica para Insumos;1183.43
+2024-2025;Milho Safrinha;30.0;193;2025-02-17;receita;Venda Cooperativa;Receita de Milho Safrinha;129923.68
+2024-2025;Soja TMG 7062;50.5;194;2024-10-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;987.22
+2024-2025;Soja TMG 7062;50.5;195;2024-10-31;despesa;Insumos;Despesa genérica para Insumos;2337.23
+2024-2025;Trigo Tremez;25.0;196;2024-08-15;receita;Venda Direta;Receita de Trigo Tremez;86044.55
+2024-2025;Soja TMG 7062;50.5;197;2024-12-07;despesa;Combustivel;Despesa genérica para Combustivel;3099.14
+2024-2025;Trigo Tremez;25.0;198;2024-08-29;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3644.45
+2024-2025;Soja TMG 7062;50.5;199;2025-02-22;receita;Venda Direta;Receita de Soja TMG 7062;111594.18
+2024-2025;Trigo Tremez;25.0;200;2024-10-02;despesa;Insumos;Despesa genérica para Insumos;1644.01
+2024-2025;Milho Safrinha;30.0;201;2025-07-09;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3930.32
+2024-2025;Milho Safrinha;30.0;202;2024-08-21;despesa;Insumos;Despesa genérica para Insumos;4726.23
+2024-2025;Milho Safrinha;30.0;203;2024-11-20;despesa;Impostos;Despesa genérica para Impostos;850.06
+2024-2025;Milho Safrinha;30.0;204;2025-07-19;despesa;Insumos;Despesa genérica para Insumos;3073.36
+2024-2025;Trigo Tremez;25.0;205;2025-05-08;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3894.87
+2024-2025;Soja TMG 7062;50.5;206;2025-01-16;receita;Venda Direta;Receita de Soja TMG 7062;85023.36
+2024-2025;Milho Safrinha;30.0;207;2025-02-23;despesa;Combustivel;Despesa genérica para Combustivel;2963.46
+2024-2025;Soja TMG 7062;50.5;208;2025-03-03;despesa;Combustivel;Despesa genérica para Combustivel;2951.83
+2024-2025;Trigo Tremez;25.0;209;2024-08-28;despesa;Combustivel;Despesa genérica para Combustivel;3819.04
+2024-2025;Soja TMG 7062;50.5;210;2025-06-09;despesa;Insumos;Despesa genérica para Insumos;2676.71
+2024-2025;Soja TMG 7062;50.5;211;2024-09-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4876.45
+2024-2025;Trigo Tremez;25.0;212;2025-07-15;despesa;Manutencao;Despesa genérica para Manutencao;4620.63
+2024-2025;Trigo Tremez;25.0;213;2025-01-31;despesa;Impostos;Despesa genérica para Impostos;3570.03
+2024-2025;Milho Safrinha;30.0;214;2024-12-13;despesa;Combustivel;Despesa genérica para Combustivel;3462.43
+2024-2025;Soja TMG 7062;50.5;215;2025-03-01;despesa;Manutencao;Despesa genérica para Manutencao;3248.28
+2024-2025;Soja TMG 7062;50.5;216;2025-05-09;despesa;Combustivel;Despesa genérica para Combustivel;664.61
+2024-2025;Trigo Tremez;25.0;217;2025-03-20;receita;Venda Cooperativa;Receita de Trigo Tremez;125287.43
+2024-2025;Milho Safrinha;30.0;218;2024-09-20;despesa;Combustivel;Despesa genérica para Combustivel;241.17
+2024-2025;Milho Safrinha;30.0;219;2025-02-25;receita;Venda Cooperativa;Receita de Milho Safrinha;122435.43
+2024-2025;Soja TMG 7062;50.5;220;2024-11-30;receita;Venda Cooperativa;Receita de Soja TMG 7062;102883.72
+2024-2025;Trigo Tremez;25.0;221;2025-06-16;despesa;Combustivel;Despesa genérica para Combustivel;3176.19
+2024-2025;Milho Safrinha;30.0;222;2024-11-23;despesa;Insumos;Despesa genérica para Insumos;1791.52
+2024-2025;Trigo Tremez;25.0;223;2024-09-16;despesa;Manutencao;Despesa genérica para Manutencao;1137.83
+2024-2025;Milho Safrinha;30.0;224;2024-11-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;654.27
+2024-2025;Milho Safrinha;30.0;225;2024-09-01;despesa;Impostos;Despesa genérica para Impostos;2360.2
+2024-2025;Soja TMG 7062;50.5;226;2024-08-29;despesa;Insumos;Despesa genérica para Insumos;1382.47
+2024-2025;Trigo Tremez;25.0;227;2024-09-23;despesa;Manutencao;Despesa genérica para Manutencao;4521.49
+2024-2025;Milho Safrinha;30.0;228;2024-11-23;despesa;Insumos;Despesa genérica para Insumos;1240.94
+2024-2025;Milho Safrinha;30.0;229;2025-03-06;despesa;Insumos;Despesa genérica para Insumos;4552.24
+2024-2025;Soja TMG 7062;50.5;230;2024-12-14;despesa;Combustivel;Despesa genérica para Combustivel;3481.62
+2024-2025;Soja TMG 7062;50.5;231;2025-03-04;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2773.96
+2024-2025;Trigo Tremez;25.0;232;2025-05-06;receita;Venda Direta;Receita de Trigo Tremez;63621.94
+2024-2025;Milho Safrinha;30.0;233;2024-10-29;despesa;Insumos;Despesa genérica para Insumos;545.66
+2024-2025;Trigo Tremez;25.0;234;2024-10-29;receita;Venda Cooperativa;Receita de Trigo Tremez;120138.55
+2024-2025;Milho Safrinha;30.0;235;2024-10-09;despesa;Manutencao;Despesa genérica para Manutencao;4967.97
+2024-2025;Milho Safrinha;30.0;236;2024-12-27;receita;Venda Direta;Receita de Milho Safrinha;92044.76
+2024-2025;Soja TMG 7062;50.5;237;2025-01-17;despesa;Combustivel;Despesa genérica para Combustivel;862.93
+2024-2025;Milho Safrinha;30.0;238;2025-07-05;despesa;Manutencao;Despesa genérica para Manutencao;4651.89
+2024-2025;Milho Safrinha;30.0;239;2024-09-23;despesa;Impostos;Despesa genérica para Impostos;903.85
+2024-2025;Soja TMG 7062;50.5;240;2024-09-25;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1695.25
+2024-2025;Trigo Tremez;25.0;241;2025-06-03;despesa;Combustivel;Despesa genérica para Combustivel;1919.39
+2024-2025;Soja TMG 7062;50.5;242;2024-10-26;despesa;Manutencao;Despesa genérica para Manutencao;4201.55
+2024-2025;Soja TMG 7062;50.5;243;2025-02-18;despesa;Impostos;Despesa genérica para Impostos;131.6
+2024-2025;Trigo Tremez;25.0;244;2025-07-27;receita;Venda Direta;Receita de Trigo Tremez;79109.09
+2024-2025;Soja TMG 7062;50.5;245;2025-04-16;despesa;Mao de Obra;Despesa genérica para Mao de Obra;563.27
+2024-2025;Milho Safrinha;30.0;246;2025-02-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2352.41
+2024-2025;Milho Safrinha;30.0;247;2025-05-24;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2759.57
+2024-2025;Soja TMG 7062;50.5;248;2025-05-07;despesa;Insumos;Despesa genérica para Insumos;1427.63
+2024-2025;Trigo Tremez;25.0;249;2024-12-04;receita;Venda Cooperativa;Receita de Trigo Tremez;87879.47
+2024-2025;Soja TMG 7062;50.5;250;2024-10-06;despesa;Combustivel;Despesa genérica para Combustivel;3183.4
+2024-2025;Milho Safrinha;30.0;251;2024-11-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1848.93
+2024-2025;Milho Safrinha;30.0;252;2024-12-01;despesa;Combustivel;Despesa genérica para Combustivel;2432.01
+2024-2025;Trigo Tremez;25.0;253;2024-11-29;receita;Venda Cooperativa;Receita de Trigo Tremez;92698.36
+2024-2025;Soja TMG 7062;50.5;254;2025-02-17;despesa;Insumos;Despesa genérica para Insumos;1152.39
+2024-2025;Trigo Tremez;25.0;255;2025-07-13;receita;Venda Direta;Receita de Trigo Tremez;51635.03
+2024-2025;Milho Safrinha;30.0;256;2025-04-10;despesa;Manutencao;Despesa genérica para Manutencao;3750.78
+2024-2025;Trigo Tremez;25.0;257;2024-10-22;receita;Venda Direta;Receita de Trigo Tremez;62622.5
+2024-2025;Soja TMG 7062;50.5;258;2025-03-13;despesa;Combustivel;Despesa genérica para Combustivel;3917.87
+2024-2025;Milho Safrinha;30.0;259;2025-03-14;despesa;Manutencao;Despesa genérica para Manutencao;3476.25
+2024-2025;Milho Safrinha;30.0;260;2024-12-24;despesa;Manutencao;Despesa genérica para Manutencao;1420.8
+2024-2025;Milho Safrinha;30.0;261;2024-08-09;receita;Venda Direta;Receita de Milho Safrinha;121484.66
+2024-2025;Milho Safrinha;30.0;262;2024-10-17;despesa;Combustivel;Despesa genérica para Combustivel;4663.77
+2024-2025;Milho Safrinha;30.0;263;2025-01-31;despesa;Combustivel;Despesa genérica para Combustivel;3089.62
+2024-2025;Trigo Tremez;25.0;264;2025-03-26;despesa;Insumos;Despesa genérica para Insumos;348.79
+2024-2025;Soja TMG 7062;50.5;265;2024-08-14;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4031.91
+2024-2025;Soja TMG 7062;50.5;266;2024-11-05;despesa;Impostos;Despesa genérica para Impostos;2383.02
+2024-2025;Milho Safrinha;30.0;267;2024-10-12;despesa;Impostos;Despesa genérica para Impostos;1165.01
+2024-2025;Milho Safrinha;30.0;268;2025-05-21;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4893.92
+2024-2025;Milho Safrinha;30.0;269;2025-03-04;despesa;Manutencao;Despesa genérica para Manutencao;4962.64
+2024-2025;Milho Safrinha;30.0;270;2025-04-12;receita;Venda Cooperativa;Receita de Milho Safrinha;82850.76
+2024-2025;Trigo Tremez;25.0;271;2025-02-23;despesa;Manutencao;Despesa genérica para Manutencao;3461.72
+2024-2025;Soja TMG 7062;50.5;272;2025-04-14;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3355.87
+2024-2025;Soja TMG 7062;50.5;273;2024-10-05;receita;Venda Direta;Receita de Soja TMG 7062;82807.6
+2024-2025;Trigo Tremez;25.0;274;2024-08-07;receita;Venda Direta;Receita de Trigo Tremez;52008.64
+2024-2025;Milho Safrinha;30.0;275;2025-02-15;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4840.16
+2024-2025;Trigo Tremez;25.0;276;2025-03-02;receita;Venda Direta;Receita de Trigo Tremez;92390.4
+2024-2025;Soja TMG 7062;50.5;277;2024-08-06;despesa;Manutencao;Despesa genérica para Manutencao;3274.93
+2024-2025;Soja TMG 7062;50.5;278;2025-06-08;despesa;Manutencao;Despesa genérica para Manutencao;3326.37
+2024-2025;Soja TMG 7062;50.5;279;2025-07-18;despesa;Insumos;Despesa genérica para Insumos;2723.23
+2024-2025;Milho Safrinha;30.0;280;2025-03-03;receita;Venda Cooperativa;Receita de Milho Safrinha;31764.72
+2024-2025;Soja TMG 7062;50.5;281;2024-11-14;receita;Venda Cooperativa;Receita de Soja TMG 7062;106426.9
+2024-2025;Trigo Tremez;25.0;282;2024-10-13;despesa;Impostos;Despesa genérica para Impostos;3642.38
+2024-2025;Milho Safrinha;30.0;283;2024-11-06;receita;Venda Cooperativa;Receita de Milho Safrinha;69493.97
+2024-2025;Trigo Tremez;25.0;284;2025-07-10;despesa;Manutencao;Despesa genérica para Manutencao;3019.2
+2024-2025;Milho Safrinha;30.0;285;2024-08-11;despesa;Insumos;Despesa genérica para Insumos;3467.08
+2024-2025;Milho Safrinha;30.0;286;2025-06-29;despesa;Combustivel;Despesa genérica para Combustivel;691.58
+2024-2025;Trigo Tremez;25.0;287;2025-04-05;receita;Venda Cooperativa;Receita de Trigo Tremez;111702.9
+2024-2025;Soja TMG 7062;50.5;288;2025-06-02;receita;Venda Direta;Receita de Soja TMG 7062;129720.36
+2024-2025;Milho Safrinha;30.0;289;2024-09-01;despesa;Combustivel;Despesa genérica para Combustivel;1317.3
+2024-2025;Trigo Tremez;25.0;290;2025-06-28;receita;Venda Direta;Receita de Trigo Tremez;98217.96
+2024-2025;Milho Safrinha;30.0;291;2025-07-02;receita;Venda Cooperativa;Receita de Milho Safrinha;16985.27
+2024-2025;Soja TMG 7062;50.5;292;2025-01-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3314.0
+2024-2025;Soja TMG 7062;50.5;293;2025-07-03;despesa;Combustivel;Despesa genérica para Combustivel;264.96
+2024-2025;Soja TMG 7062;50.5;294;2024-08-30;receita;Venda Cooperativa;Receita de Soja TMG 7062;52377.82
+2024-2025;Trigo Tremez;25.0;295;2024-09-02;despesa;Combustivel;Despesa genérica para Combustivel;4646.35
+2024-2025;Milho Safrinha;30.0;296;2025-06-12;despesa;Combustivel;Despesa genérica para Combustivel;4852.24
+2024-2025;Milho Safrinha;30.0;297;2024-12-08;despesa;Combustivel;Despesa genérica para Combustivel;105.93
+2024-2025;Milho Safrinha;30.0;298;2025-06-03;despesa;Manutencao;Despesa genérica para Manutencao;3987.38
+2024-2025;Soja TMG 7062;50.5;299;2025-05-24;despesa;Manutencao;Despesa genérica para Manutencao;1519.92
+2024-2025;Soja TMG 7062;50.5;300;2024-11-29;receita;Venda Direta;Receita de Soja TMG 7062;23495.9
+2024-2025;Trigo Tremez;25.0;301;2025-04-29;receita;Venda Cooperativa;Receita de Trigo Tremez;11017.38
+2024-2025;Soja TMG 7062;50.5;302;2025-05-14;despesa;Manutencao;Despesa genérica para Manutencao;3700.91
+2024-2025;Soja TMG 7062;50.5;303;2024-08-01;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2441.09
+2024-2025;Milho Safrinha;30.0;304;2024-11-24;despesa;Insumos;Despesa genérica para Insumos;610.48
+2024-2025;Milho Safrinha;30.0;305;2024-09-19;despesa;Manutencao;Despesa genérica para Manutencao;330.34
+2024-2025;Soja TMG 7062;50.5;306;2024-11-15;despesa;Insumos;Despesa genérica para Insumos;4150.75
+2024-2025;Soja TMG 7062;50.5;307;2025-02-25;despesa;Insumos;Despesa genérica para Insumos;2640.86
+2024-2025;Trigo Tremez;25.0;308;2024-12-30;despesa;Impostos;Despesa genérica para Impostos;4228.98
+2024-2025;Soja TMG 7062;50.5;309;2025-02-11;receita;Venda Direta;Receita de Soja TMG 7062;125516.4
+2024-2025;Trigo Tremez;25.0;310;2025-05-06;receita;Venda Direta;Receita de Trigo Tremez;18537.32
+2024-2025;Trigo Tremez;25.0;311;2024-09-02;receita;Venda Cooperativa;Receita de Trigo Tremez;73203.41
+2024-2025;Milho Safrinha;30.0;312;2025-05-16;receita;Venda Direta;Receita de Milho Safrinha;76130.68
+2024-2025;Soja TMG 7062;50.5;313;2025-05-16;despesa;Manutencao;Despesa genérica para Manutencao;3996.84
+2024-2025;Milho Safrinha;30.0;314;2024-11-21;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1680.73
+2024-2025;Trigo Tremez;25.0;315;2025-04-11;despesa;Combustivel;Despesa genérica para Combustivel;4121.8
+2024-2025;Trigo Tremez;25.0;316;2025-07-24;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2582.51
+2024-2025;Soja TMG 7062;50.5;317;2024-11-06;despesa;Insumos;Despesa genérica para Insumos;1147.05
+2024-2025;Trigo Tremez;25.0;318;2024-09-01;despesa;Combustivel;Despesa genérica para Combustivel;2025.47
+2024-2025;Trigo Tremez;25.0;319;2024-10-13;despesa;Insumos;Despesa genérica para Insumos;1564.77
+2024-2025;Milho Safrinha;30.0;320;2025-01-24;despesa;Insumos;Despesa genérica para Insumos;411.98
+2024-2025;Trigo Tremez;25.0;321;2024-12-05;receita;Venda Direta;Receita de Trigo Tremez;39820.84
+2024-2025;Milho Safrinha;30.0;322;2025-04-09;despesa;Insumos;Despesa genérica para Insumos;2605.27
+2024-2025;Trigo Tremez;25.0;323;2025-06-13;despesa;Manutencao;Despesa genérica para Manutencao;592.15
+2024-2025;Soja TMG 7062;50.5;324;2024-09-30;receita;Venda Direta;Receita de Soja TMG 7062;109989.16
+2024-2025;Trigo Tremez;25.0;325;2025-02-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;998.22
+2024-2025;Soja TMG 7062;50.5;326;2025-03-31;despesa;Impostos;Despesa genérica para Impostos;417.2
+2024-2025;Soja TMG 7062;50.5;327;2024-08-30;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4721.07
+2024-2025;Milho Safrinha;30.0;328;2025-01-27;despesa;Insumos;Despesa genérica para Insumos;3361.84
+2024-2025;Milho Safrinha;30.0;329;2025-01-01;receita;Venda Direta;Receita de Milho Safrinha;115769.37
+2024-2025;Trigo Tremez;25.0;330;2024-12-14;despesa;Manutencao;Despesa genérica para Manutencao;631.27
+2024-2025;Soja TMG 7062;50.5;331;2024-11-17;receita;Venda Direta;Receita de Soja TMG 7062;55884.58
+2024-2025;Milho Safrinha;30.0;332;2024-10-05;despesa;Impostos;Despesa genérica para Impostos;3391.46
+2024-2025;Milho Safrinha;30.0;333;2024-08-30;despesa;Combustivel;Despesa genérica para Combustivel;755.51
+2024-2025;Soja TMG 7062;50.5;334;2025-01-23;receita;Venda Direta;Receita de Soja TMG 7062;120663.38
+2024-2025;Trigo Tremez;25.0;335;2024-12-20;despesa;Impostos;Despesa genérica para Impostos;547.11
+2024-2025;Milho Safrinha;30.0;336;2025-05-09;receita;Venda Direta;Receita de Milho Safrinha;111438.43
+2024-2025;Soja TMG 7062;50.5;337;2024-12-29;despesa;Insumos;Despesa genérica para Insumos;3378.85
+2024-2025;Milho Safrinha;30.0;338;2025-02-07;despesa;Impostos;Despesa genérica para Impostos;1529.58
+2024-2025;Soja TMG 7062;50.5;339;2024-09-24;receita;Venda Direta;Receita de Soja TMG 7062;31781.46
+2024-2025;Trigo Tremez;25.0;340;2025-03-11;despesa;Combustivel;Despesa genérica para Combustivel;2297.3
+2024-2025;Trigo Tremez;25.0;341;2025-01-14;despesa;Impostos;Despesa genérica para Impostos;4239.26
+2024-2025;Soja TMG 7062;50.5;342;2025-04-13;receita;Venda Cooperativa;Receita de Soja TMG 7062;49289.55
+2024-2025;Trigo Tremez;25.0;343;2025-05-23;receita;Venda Cooperativa;Receita de Trigo Tremez;139178.8
+2024-2025;Trigo Tremez;25.0;344;2025-07-07;despesa;Impostos;Despesa genérica para Impostos;1746.6
+2024-2025;Soja TMG 7062;50.5;345;2024-09-04;receita;Venda Cooperativa;Receita de Soja TMG 7062;52597.4
+2024-2025;Soja TMG 7062;50.5;346;2024-11-21;despesa;Manutencao;Despesa genérica para Manutencao;748.5
+2024-2025;Soja TMG 7062;50.5;347;2025-05-19;receita;Venda Cooperativa;Receita de Soja TMG 7062;137180.56
+2024-2025;Soja TMG 7062;50.5;348;2025-05-07;despesa;Insumos;Despesa genérica para Insumos;4239.7
+2024-2025;Soja TMG 7062;50.5;349;2024-10-20;despesa;Impostos;Despesa genérica para Impostos;3895.28
+2024-2025;Trigo Tremez;25.0;350;2025-03-07;despesa;Insumos;Despesa genérica para Insumos;2934.58
+2024-2025;Trigo Tremez;25.0;351;2025-06-16;receita;Venda Cooperativa;Receita de Trigo Tremez;99531.19
+2024-2025;Soja TMG 7062;50.5;352;2025-04-27;despesa;Manutencao;Despesa genérica para Manutencao;4986.24
+2024-2025;Soja TMG 7062;50.5;353;2025-01-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3820.25
+2024-2025;Soja TMG 7062;50.5;354;2025-07-15;despesa;Manutencao;Despesa genérica para Manutencao;1636.88
+2024-2025;Milho Safrinha;30.0;355;2024-10-05;receita;Venda Cooperativa;Receita de Milho Safrinha;51215.34
+2024-2025;Trigo Tremez;25.0;356;2024-11-08;despesa;Combustivel;Despesa genérica para Combustivel;3102.12
+2024-2025;Trigo Tremez;25.0;357;2025-06-13;despesa;Insumos;Despesa genérica para Insumos;146.17
+2024-2025;Trigo Tremez;25.0;358;2025-06-25;despesa;Manutencao;Despesa genérica para Manutencao;4913.19
+2024-2025;Trigo Tremez;25.0;359;2025-03-31;despesa;Insumos;Despesa genérica para Insumos;661.89
+2024-2025;Soja TMG 7062;50.5;360;2024-08-15;despesa;Impostos;Despesa genérica para Impostos;4800.35
+2024-2025;Milho Safrinha;30.0;361;2024-12-21;receita;Venda Cooperativa;Receita de Milho Safrinha;122453.35
+2024-2025;Trigo Tremez;25.0;362;2025-03-15;despesa;Insumos;Despesa genérica para Insumos;4702.26
+2024-2025;Trigo Tremez;25.0;363;2025-07-06;despesa;Impostos;Despesa genérica para Impostos;4349.23
+2024-2025;Milho Safrinha;30.0;364;2024-11-02;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4442.49
+2024-2025;Milho Safrinha;30.0;365;2024-09-23;despesa;Manutencao;Despesa genérica para Manutencao;4091.69
+2024-2025;Trigo Tremez;25.0;366;2024-12-15;despesa;Insumos;Despesa genérica para Insumos;1847.19
+2024-2025;Milho Safrinha;30.0;367;2025-03-27;despesa;Manutencao;Despesa genérica para Manutencao;4197.18
+2024-2025;Milho Safrinha;30.0;368;2024-10-12;despesa;Impostos;Despesa genérica para Impostos;1720.56
+2024-2025;Trigo Tremez;25.0;369;2025-06-23;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2844.07
+2024-2025;Trigo Tremez;25.0;370;2024-10-22;despesa;Manutencao;Despesa genérica para Manutencao;3808.47
+2024-2025;Trigo Tremez;25.0;371;2024-09-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2436.16
+2024-2025;Trigo Tremez;25.0;372;2024-11-13;despesa;Impostos;Despesa genérica para Impostos;4959.22
+2024-2025;Trigo Tremez;25.0;373;2024-11-26;despesa;Impostos;Despesa genérica para Impostos;794.87
+2024-2025;Soja TMG 7062;50.5;374;2024-09-10;despesa;Impostos;Despesa genérica para Impostos;4344.99
+2024-2025;Milho Safrinha;30.0;375;2025-06-02;receita;Venda Direta;Receita de Milho Safrinha;28270.15
+2024-2025;Trigo Tremez;25.0;376;2025-01-12;receita;Venda Direta;Receita de Trigo Tremez;149811.51
+2024-2025;Soja TMG 7062;50.5;377;2025-02-12;receita;Venda Cooperativa;Receita de Soja TMG 7062;64702.96
+2024-2025;Trigo Tremez;25.0;378;2024-09-12;receita;Venda Direta;Receita de Trigo Tremez;45767.81
+2024-2025;Milho Safrinha;30.0;379;2025-01-20;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2309.77
+2024-2025;Trigo Tremez;25.0;380;2025-02-19;despesa;Combustivel;Despesa genérica para Combustivel;914.16
+2024-2025;Trigo Tremez;25.0;381;2025-05-31;despesa;Combustivel;Despesa genérica para Combustivel;842.11
+2024-2025;Trigo Tremez;25.0;382;2024-12-20;despesa;Insumos;Despesa genérica para Insumos;2600.64
+2024-2025;Trigo Tremez;25.0;383;2025-02-06;despesa;Insumos;Despesa genérica para Insumos;1131.84
+2024-2025;Trigo Tremez;25.0;384;2024-12-14;despesa;Impostos;Despesa genérica para Impostos;1013.25
+2024-2025;Soja TMG 7062;50.5;385;2025-05-23;despesa;Combustivel;Despesa genérica para Combustivel;4389.97
+2024-2025;Trigo Tremez;25.0;386;2024-11-02;despesa;Combustivel;Despesa genérica para Combustivel;2445.31
+2024-2025;Trigo Tremez;25.0;387;2024-09-06;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2772.33
+2024-2025;Trigo Tremez;25.0;388;2025-05-17;despesa;Manutencao;Despesa genérica para Manutencao;3197.18
+2024-2025;Trigo Tremez;25.0;389;2024-11-03;despesa;Combustivel;Despesa genérica para Combustivel;2931.31
+2024-2025;Milho Safrinha;30.0;390;2024-11-17;despesa;Manutencao;Despesa genérica para Manutencao;705.29
+2024-2025;Trigo Tremez;25.0;391;2025-04-03;receita;Venda Direta;Receita de Trigo Tremez;33450.02
+2024-2025;Milho Safrinha;30.0;392;2024-12-13;receita;Venda Cooperativa;Receita de Milho Safrinha;84533.85
+2024-2025;Milho Safrinha;30.0;393;2024-11-14;receita;Venda Direta;Receita de Milho Safrinha;112768.24
+2024-2025;Milho Safrinha;30.0;394;2025-05-12;despesa;Manutencao;Despesa genérica para Manutencao;3404.45
+2024-2025;Trigo Tremez;25.0;395;2025-07-30;receita;Venda Cooperativa;Receita de Trigo Tremez;116969.93
+2024-2025;Trigo Tremez;25.0;396;2025-05-31;despesa;Manutencao;Despesa genérica para Manutencao;802.67
+2024-2025;Soja TMG 7062;50.5;397;2024-09-15;despesa;Impostos;Despesa genérica para Impostos;1505.61
+2024-2025;Trigo Tremez;25.0;398;2024-09-16;despesa;Insumos;Despesa genérica para Insumos;1606.06
+2024-2025;Trigo Tremez;25.0;399;2025-04-14;receita;Venda Direta;Receita de Trigo Tremez;52195.05
+2024-2025;Trigo Tremez;25.0;400;2024-11-22;despesa;Insumos;Despesa genérica para Insumos;1792.21
+2024-2025;Trigo Tremez;25.0;401;2024-12-31;receita;Venda Direta;Receita de Trigo Tremez;97088.83
+2024-2025;Trigo Tremez;25.0;402;2025-07-03;despesa;Manutencao;Despesa genérica para Manutencao;3027.05
+2024-2025;Soja TMG 7062;50.5;403;2024-12-22;despesa;Insumos;Despesa genérica para Insumos;2723.13
+2024-2025;Milho Safrinha;30.0;404;2024-11-13;despesa;Combustivel;Despesa genérica para Combustivel;3310.53
+2024-2025;Soja TMG 7062;50.5;405;2025-03-15;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2227.16
+2024-2025;Milho Safrinha;30.0;406;2025-02-07;despesa;Insumos;Despesa genérica para Insumos;255.33
+2024-2025;Soja TMG 7062;50.5;407;2025-05-30;receita;Venda Direta;Receita de Soja TMG 7062;80802.72
+2024-2025;Trigo Tremez;25.0;408;2025-02-21;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2056.53
+2024-2025;Milho Safrinha;30.0;409;2024-08-12;receita;Venda Cooperativa;Receita de Milho Safrinha;111717.63
+2024-2025;Soja TMG 7062;50.5;410;2024-10-15;despesa;Manutencao;Despesa genérica para Manutencao;1345.04
+2024-2025;Soja TMG 7062;50.5;411;2025-05-26;receita;Venda Direta;Receita de Soja TMG 7062;71890.55
+2024-2025;Milho Safrinha;30.0;412;2024-10-25;receita;Venda Direta;Receita de Milho Safrinha;67886.13
+2024-2025;Milho Safrinha;30.0;413;2025-01-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;963.86
+2024-2025;Trigo Tremez;25.0;414;2025-04-21;despesa;Insumos;Despesa genérica para Insumos;4152.78
+2024-2025;Trigo Tremez;25.0;415;2024-09-02;despesa;Manutencao;Despesa genérica para Manutencao;3205.13
+2024-2025;Soja TMG 7062;50.5;416;2025-07-23;despesa;Insumos;Despesa genérica para Insumos;4976.79
+2024-2025;Soja TMG 7062;50.5;417;2025-06-28;despesa;Impostos;Despesa genérica para Impostos;275.18
+2024-2025;Milho Safrinha;30.0;418;2025-04-15;despesa;Insumos;Despesa genérica para Insumos;3055.58
+2024-2025;Trigo Tremez;25.0;419;2024-12-10;despesa;Manutencao;Despesa genérica para Manutencao;2297.02
+2024-2025;Milho Safrinha;30.0;420;2024-10-16;receita;Venda Cooperativa;Receita de Milho Safrinha;31023.05
+2024-2025;Trigo Tremez;25.0;421;2024-11-22;despesa;Manutencao;Despesa genérica para Manutencao;4957.79
+2024-2025;Milho Safrinha;30.0;422;2025-06-09;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2190.07
+2024-2025;Milho Safrinha;30.0;423;2024-09-13;receita;Venda Direta;Receita de Milho Safrinha;80196.08
+2024-2025;Milho Safrinha;30.0;424;2025-04-13;despesa;Impostos;Despesa genérica para Impostos;995.32
+2024-2025;Trigo Tremez;25.0;425;2025-07-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1380.59
+2024-2025;Soja TMG 7062;50.5;426;2024-12-28;receita;Venda Direta;Receita de Soja TMG 7062;126792.65
+2024-2025;Milho Safrinha;30.0;427;2025-04-19;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2813.48
+2024-2025;Trigo Tremez;25.0;428;2025-02-10;despesa;Impostos;Despesa genérica para Impostos;4412.68
+2024-2025;Milho Safrinha;30.0;429;2025-07-05;despesa;Mao de Obra;Despesa genérica para Mao de Obra;594.16
+2024-2025;Milho Safrinha;30.0;430;2025-06-11;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2977.79
+2024-2025;Trigo Tremez;25.0;431;2025-04-30;despesa;Mao de Obra;Despesa genérica para Mao de Obra;238.26
+2024-2025;Trigo Tremez;25.0;432;2024-08-13;receita;Venda Direta;Receita de Trigo Tremez;102960.32
+2024-2025;Trigo Tremez;25.0;433;2024-09-17;despesa;Combustivel;Despesa genérica para Combustivel;566.3
+2024-2025;Soja TMG 7062;50.5;434;2025-04-14;despesa;Combustivel;Despesa genérica para Combustivel;1007.99
+2024-2025;Trigo Tremez;25.0;435;2025-05-14;despesa;Manutencao;Despesa genérica para Manutencao;733.64
+2024-2025;Milho Safrinha;30.0;436;2025-03-21;receita;Venda Cooperativa;Receita de Milho Safrinha;62078.11
+2024-2025;Soja TMG 7062;50.5;437;2025-05-12;despesa;Insumos;Despesa genérica para Insumos;677.96
+2024-2025;Trigo Tremez;25.0;438;2025-05-10;despesa;Combustivel;Despesa genérica para Combustivel;2033.89
+2024-2025;Milho Safrinha;30.0;439;2025-01-04;receita;Venda Cooperativa;Receita de Milho Safrinha;118048.01
+2024-2025;Milho Safrinha;30.0;440;2025-01-15;receita;Venda Direta;Receita de Milho Safrinha;16060.92
+2024-2025;Milho Safrinha;30.0;441;2025-05-22;despesa;Combustivel;Despesa genérica para Combustivel;2494.1
+2024-2025;Soja TMG 7062;50.5;442;2025-03-23;receita;Venda Cooperativa;Receita de Soja TMG 7062;50145.22
+2024-2025;Trigo Tremez;25.0;443;2025-07-30;despesa;Insumos;Despesa genérica para Insumos;3572.84
+2024-2025;Milho Safrinha;30.0;444;2025-03-09;despesa;Impostos;Despesa genérica para Impostos;1143.13
+2024-2025;Milho Safrinha;30.0;445;2024-10-07;despesa;Combustivel;Despesa genérica para Combustivel;3333.9
+2024-2025;Trigo Tremez;25.0;446;2025-04-04;despesa;Insumos;Despesa genérica para Insumos;4754.29
+2024-2025;Soja TMG 7062;50.5;447;2025-05-22;despesa;Combustivel;Despesa genérica para Combustivel;4121.11
+2024-2025;Milho Safrinha;30.0;448;2025-04-23;despesa;Combustivel;Despesa genérica para Combustivel;2632.68
+2024-2025;Trigo Tremez;25.0;449;2025-01-16;receita;Venda Direta;Receita de Trigo Tremez;67754.72
+2024-2025;Trigo Tremez;25.0;450;2025-04-09;receita;Venda Cooperativa;Receita de Trigo Tremez;115760.83
+2024-2025;Milho Safrinha;30.0;451;2025-06-05;receita;Venda Direta;Receita de Milho Safrinha;51119.18
+2024-2025;Soja TMG 7062;50.5;452;2025-05-24;despesa;Insumos;Despesa genérica para Insumos;534.12
+2024-2025;Milho Safrinha;30.0;453;2025-01-28;despesa;Manutencao;Despesa genérica para Manutencao;4141.94
+2024-2025;Soja TMG 7062;50.5;454;2025-06-10;despesa;Insumos;Despesa genérica para Insumos;2867.4
+2024-2025;Milho Safrinha;30.0;455;2025-02-27;receita;Venda Cooperativa;Receita de Milho Safrinha;87598.95
+2024-2025;Trigo Tremez;25.0;456;2024-12-10;receita;Venda Direta;Receita de Trigo Tremez;80727.55
+2024-2025;Soja TMG 7062;50.5;457;2025-04-06;despesa;Impostos;Despesa genérica para Impostos;206.96
+2024-2025;Milho Safrinha;30.0;458;2025-01-13;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2023.89
+2024-2025;Milho Safrinha;30.0;459;2025-07-19;receita;Venda Cooperativa;Receita de Milho Safrinha;52351.36
+2024-2025;Trigo Tremez;25.0;460;2025-04-25;receita;Venda Direta;Receita de Trigo Tremez;99499.81
+2024-2025;Milho Safrinha;30.0;461;2024-10-25;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4200.37
+2024-2025;Trigo Tremez;25.0;462;2025-07-09;receita;Venda Cooperativa;Receita de Trigo Tremez;103274.88
+2024-2025;Trigo Tremez;25.0;463;2024-10-03;despesa;Insumos;Despesa genérica para Insumos;3040.12
+2024-2025;Trigo Tremez;25.0;464;2024-10-04;receita;Venda Direta;Receita de Trigo Tremez;120507.32
+2024-2025;Trigo Tremez;25.0;465;2025-01-03;despesa;Combustivel;Despesa genérica para Combustivel;2401.91
+2024-2025;Milho Safrinha;30.0;466;2025-02-06;despesa;Insumos;Despesa genérica para Insumos;4803.61
+2024-2025;Milho Safrinha;30.0;467;2025-06-15;despesa;Insumos;Despesa genérica para Insumos;2432.03
+2024-2025;Trigo Tremez;25.0;468;2024-12-14;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1018.17
+2024-2025;Trigo Tremez;25.0;469;2025-02-15;receita;Venda Cooperativa;Receita de Trigo Tremez;108152.6
+2024-2025;Trigo Tremez;25.0;470;2025-04-19;despesa;Combustivel;Despesa genérica para Combustivel;2636.79
+2024-2025;Milho Safrinha;30.0;471;2025-01-22;receita;Venda Cooperativa;Receita de Milho Safrinha;132144.82
+2024-2025;Soja TMG 7062;50.5;472;2024-12-18;despesa;Combustivel;Despesa genérica para Combustivel;3408.19
+2024-2025;Milho Safrinha;30.0;473;2025-07-28;despesa;Insumos;Despesa genérica para Insumos;248.72
+2024-2025;Soja TMG 7062;50.5;474;2024-09-19;receita;Venda Cooperativa;Receita de Soja TMG 7062;122469.88
+2024-2025;Soja TMG 7062;50.5;475;2025-05-01;receita;Venda Cooperativa;Receita de Soja TMG 7062;86860.72
+2024-2025;Soja TMG 7062;50.5;476;2025-01-02;despesa;Insumos;Despesa genérica para Insumos;3335.4
+2024-2025;Milho Safrinha;30.0;477;2024-12-18;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3543.74
+2024-2025;Milho Safrinha;30.0;478;2024-12-24;despesa;Combustivel;Despesa genérica para Combustivel;2520.15
+2024-2025;Soja TMG 7062;50.5;479;2024-11-10;receita;Venda Cooperativa;Receita de Soja TMG 7062;128096.31
+2024-2025;Milho Safrinha;30.0;480;2025-04-15;despesa;Manutencao;Despesa genérica para Manutencao;3359.69
+2024-2025;Soja TMG 7062;50.5;481;2024-11-02;despesa;Insumos;Despesa genérica para Insumos;4749.23
+2024-2025;Milho Safrinha;30.0;482;2025-01-19;receita;Venda Direta;Receita de Milho Safrinha;148598.66
+2024-2025;Trigo Tremez;25.0;483;2024-12-16;despesa;Combustivel;Despesa genérica para Combustivel;4919.45
+2024-2025;Soja TMG 7062;50.5;484;2025-01-23;despesa;Impostos;Despesa genérica para Impostos;2033.25
+2024-2025;Soja TMG 7062;50.5;485;2025-03-09;despesa;Insumos;Despesa genérica para Insumos;417.06
+2024-2025;Milho Safrinha;30.0;486;2024-10-30;despesa;Combustivel;Despesa genérica para Combustivel;1472.58
+2024-2025;Trigo Tremez;25.0;487;2025-07-17;receita;Venda Direta;Receita de Trigo Tremez;51340.32
+2024-2025;Milho Safrinha;30.0;488;2024-09-21;despesa;Combustivel;Despesa genérica para Combustivel;300.1
+2024-2025;Soja TMG 7062;50.5;489;2024-10-08;despesa;Insumos;Despesa genérica para Insumos;4366.78
+2024-2025;Trigo Tremez;25.0;490;2024-12-03;despesa;Impostos;Despesa genérica para Impostos;755.71
+2024-2025;Soja TMG 7062;50.5;491;2025-03-16;despesa;Insumos;Despesa genérica para Insumos;1496.5
+2024-2025;Soja TMG 7062;50.5;492;2025-07-09;receita;Venda Cooperativa;Receita de Soja TMG 7062;147304.83
+2024-2025;Soja TMG 7062;50.5;493;2024-08-27;despesa;Combustivel;Despesa genérica para Combustivel;3865.34
+2024-2025;Trigo Tremez;25.0;494;2025-03-18;despesa;Combustivel;Despesa genérica para Combustivel;2782.39
+2024-2025;Milho Safrinha;30.0;495;2025-03-10;receita;Venda Direta;Receita de Milho Safrinha;36935.28
+2024-2025;Soja TMG 7062;50.5;496;2025-03-07;receita;Venda Cooperativa;Receita de Soja TMG 7062;77958.86
+2024-2025;Milho Safrinha;30.0;497;2024-10-13;despesa;Combustivel;Despesa genérica para Combustivel;2452.15
+2024-2025;Soja TMG 7062;50.5;498;2025-07-05;despesa;Insumos;Despesa genérica para Insumos;3916.53
+2024-2025;Trigo Tremez;25.0;499;2025-06-11;despesa;Mao de Obra;Despesa genérica para Mao de Obra;983.4
+2024-2025;Trigo Tremez;25.0;500;2024-11-02;despesa;Impostos;Despesa genérica para Impostos;840.79
+2024-2025;Soja TMG 7062;50.5;501;2025-04-10;despesa;Impostos;Despesa genérica para Impostos;3752.13
+2024-2025;Trigo Tremez;25.0;502;2025-07-24;despesa;Insumos;Despesa genérica para Insumos;1765.42
+2024-2025;Milho Safrinha;30.0;503;2025-05-15;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3125.87
+2024-2025;Soja TMG 7062;50.5;504;2025-02-28;receita;Venda Direta;Receita de Soja TMG 7062;44865.14
+2024-2025;Milho Safrinha;30.0;505;2024-11-02;receita;Venda Direta;Receita de Milho Safrinha;68048.32
+2024-2025;Trigo Tremez;25.0;506;2025-04-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4722.0
+2024-2025;Trigo Tremez;25.0;507;2025-03-21;despesa;Insumos;Despesa genérica para Insumos;4825.78
+2024-2025;Soja TMG 7062;50.5;508;2025-04-17;despesa;Combustivel;Despesa genérica para Combustivel;3401.05
+2024-2025;Milho Safrinha;30.0;509;2024-10-10;receita;Venda Direta;Receita de Milho Safrinha;61703.3
+2024-2025;Trigo Tremez;25.0;510;2025-05-09;despesa;Combustivel;Despesa genérica para Combustivel;4457.59
+2024-2025;Milho Safrinha;30.0;511;2025-04-14;despesa;Manutencao;Despesa genérica para Manutencao;2609.18
+2024-2025;Milho Safrinha;30.0;512;2024-08-12;despesa;Impostos;Despesa genérica para Impostos;1148.63
+2024-2025;Milho Safrinha;30.0;513;2025-05-02;despesa;Combustivel;Despesa genérica para Combustivel;3507.09
+2024-2025;Milho Safrinha;30.0;514;2025-07-14;receita;Venda Direta;Receita de Milho Safrinha;123967.5
+2024-2025;Trigo Tremez;25.0;515;2025-04-14;despesa;Impostos;Despesa genérica para Impostos;226.03
+2024-2025;Trigo Tremez;25.0;516;2025-07-23;despesa;Manutencao;Despesa genérica para Manutencao;1817.22
+2024-2025;Soja TMG 7062;50.5;517;2024-12-20;despesa;Insumos;Despesa genérica para Insumos;4778.7
+2024-2025;Soja TMG 7062;50.5;518;2024-12-30;despesa;Insumos;Despesa genérica para Insumos;1966.28
+2024-2025;Trigo Tremez;25.0;519;2024-12-30;receita;Venda Cooperativa;Receita de Trigo Tremez;61158.49
+2024-2025;Milho Safrinha;30.0;520;2025-05-24;despesa;Impostos;Despesa genérica para Impostos;1686.76
+2024-2025;Soja TMG 7062;50.5;521;2025-05-14;receita;Venda Direta;Receita de Soja TMG 7062;56453.1
+2024-2025;Trigo Tremez;25.0;522;2025-07-05;despesa;Impostos;Despesa genérica para Impostos;4813.36
+2024-2025;Trigo Tremez;25.0;523;2025-05-24;despesa;Impostos;Despesa genérica para Impostos;1467.16
+2024-2025;Soja TMG 7062;50.5;524;2025-02-20;receita;Venda Cooperativa;Receita de Soja TMG 7062;94395.31
+2024-2025;Soja TMG 7062;50.5;525;2024-08-24;despesa;Combustivel;Despesa genérica para Combustivel;4480.2
+2024-2025;Milho Safrinha;30.0;526;2025-02-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1828.38
+2024-2025;Trigo Tremez;25.0;527;2025-06-30;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1541.74
+2024-2025;Trigo Tremez;25.0;528;2024-10-08;receita;Venda Cooperativa;Receita de Trigo Tremez;139224.32
+2024-2025;Trigo Tremez;25.0;529;2024-10-15;despesa;Combustivel;Despesa genérica para Combustivel;4540.37
+2024-2025;Trigo Tremez;25.0;530;2025-02-16;receita;Venda Direta;Receita de Trigo Tremez;110939.49
+2024-2025;Milho Safrinha;30.0;531;2025-02-12;despesa;Mao de Obra;Despesa genérica para Mao de Obra;961.16
+2024-2025;Milho Safrinha;30.0;532;2025-06-08;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2232.35
+2024-2025;Milho Safrinha;30.0;533;2024-08-30;receita;Venda Direta;Receita de Milho Safrinha;26378.94
+2024-2025;Trigo Tremez;25.0;534;2025-04-18;receita;Venda Direta;Receita de Trigo Tremez;76402.1
+2024-2025;Trigo Tremez;25.0;535;2024-08-18;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1325.08
+2024-2025;Soja TMG 7062;50.5;536;2025-06-10;despesa;Insumos;Despesa genérica para Insumos;649.4
+2024-2025;Milho Safrinha;30.0;537;2025-06-25;despesa;Impostos;Despesa genérica para Impostos;2053.75
+2024-2025;Soja TMG 7062;50.5;538;2024-11-11;despesa;Insumos;Despesa genérica para Insumos;2489.53
+2024-2025;Trigo Tremez;25.0;539;2025-02-03;despesa;Combustivel;Despesa genérica para Combustivel;3972.51
+2024-2025;Trigo Tremez;25.0;540;2024-08-23;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1236.24
+2024-2025;Trigo Tremez;25.0;541;2024-09-26;receita;Venda Cooperativa;Receita de Trigo Tremez;136053.25
+2024-2025;Soja TMG 7062;50.5;542;2025-03-12;despesa;Manutencao;Despesa genérica para Manutencao;493.72
+2024-2025;Soja TMG 7062;50.5;543;2025-05-29;despesa;Manutencao;Despesa genérica para Manutencao;105.49
+2024-2025;Trigo Tremez;25.0;544;2025-06-01;despesa;Insumos;Despesa genérica para Insumos;4018.07
+2024-2025;Milho Safrinha;30.0;545;2025-04-03;despesa;Manutencao;Despesa genérica para Manutencao;3835.32
+2024-2025;Trigo Tremez;25.0;546;2024-10-01;despesa;Manutencao;Despesa genérica para Manutencao;4199.01
+2024-2025;Trigo Tremez;25.0;547;2025-06-28;despesa;Combustivel;Despesa genérica para Combustivel;4942.01
+2024-2025;Trigo Tremez;25.0;548;2024-12-13;despesa;Manutencao;Despesa genérica para Manutencao;280.46
+2024-2025;Milho Safrinha;30.0;549;2025-07-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3193.1
+2024-2025;Trigo Tremez;25.0;550;2024-08-09;despesa;Combustivel;Despesa genérica para Combustivel;3760.88
+2024-2025;Milho Safrinha;30.0;551;2025-01-31;despesa;Insumos;Despesa genérica para Insumos;1683.28
+2024-2025;Soja TMG 7062;50.5;552;2025-04-04;receita;Venda Cooperativa;Receita de Soja TMG 7062;86901.16
+2024-2025;Soja TMG 7062;50.5;553;2025-01-29;despesa;Manutencao;Despesa genérica para Manutencao;3515.31
+2024-2025;Trigo Tremez;25.0;554;2024-10-27;despesa;Manutencao;Despesa genérica para Manutencao;4593.31
+2024-2025;Milho Safrinha;30.0;555;2025-01-24;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2676.25
+2024-2025;Milho Safrinha;30.0;556;2024-11-25;despesa;Manutencao;Despesa genérica para Manutencao;3873.67
+2024-2025;Milho Safrinha;30.0;557;2025-07-12;receita;Venda Cooperativa;Receita de Milho Safrinha;67675.47
+2024-2025;Trigo Tremez;25.0;558;2025-03-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;222.71
+2024-2025;Trigo Tremez;25.0;559;2025-06-10;despesa;Insumos;Despesa genérica para Insumos;2770.34
+2024-2025;Trigo Tremez;25.0;560;2025-06-27;despesa;Insumos;Despesa genérica para Insumos;2189.06
+2024-2025;Trigo Tremez;25.0;561;2025-04-01;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2375.27
+2024-2025;Milho Safrinha;30.0;562;2025-04-27;receita;Venda Direta;Receita de Milho Safrinha;56082.54
+2024-2025;Trigo Tremez;25.0;563;2025-06-07;despesa;Manutencao;Despesa genérica para Manutencao;3334.0
+2024-2025;Soja TMG 7062;50.5;564;2024-09-09;despesa;Manutencao;Despesa genérica para Manutencao;1758.66
+2024-2025;Milho Safrinha;30.0;565;2025-01-11;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4990.07
+2024-2025;Soja TMG 7062;50.5;566;2024-11-24;receita;Venda Direta;Receita de Soja TMG 7062;89237.73
+2024-2025;Trigo Tremez;25.0;567;2025-01-02;despesa;Manutencao;Despesa genérica para Manutencao;2998.01
+2024-2025;Milho Safrinha;30.0;568;2025-06-02;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1833.22
+2024-2025;Trigo Tremez;25.0;569;2024-12-28;despesa;Insumos;Despesa genérica para Insumos;4068.82
+2024-2025;Trigo Tremez;25.0;570;2025-02-14;despesa;Manutencao;Despesa genérica para Manutencao;865.51
+2024-2025;Soja TMG 7062;50.5;571;2024-12-11;receita;Venda Direta;Receita de Soja TMG 7062;63638.83
+2024-2025;Trigo Tremez;25.0;572;2025-07-21;despesa;Impostos;Despesa genérica para Impostos;751.36
+2024-2025;Milho Safrinha;30.0;573;2024-10-18;despesa;Manutencao;Despesa genérica para Manutencao;2987.06
+2024-2025;Soja TMG 7062;50.5;574;2024-09-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4333.89
+2024-2025;Milho Safrinha;30.0;575;2024-09-09;receita;Venda Direta;Receita de Milho Safrinha;68503.94
+2024-2025;Soja TMG 7062;50.5;576;2024-12-26;despesa;Combustivel;Despesa genérica para Combustivel;4290.85
+2024-2025;Milho Safrinha;30.0;577;2025-07-05;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3355.95
+2024-2025;Soja TMG 7062;50.5;578;2024-11-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4210.71
+2024-2025;Milho Safrinha;30.0;579;2025-01-18;receita;Venda Cooperativa;Receita de Milho Safrinha;125663.68
+2024-2025;Milho Safrinha;30.0;580;2024-08-24;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4601.91
+2024-2025;Trigo Tremez;25.0;581;2024-10-30;despesa;Insumos;Despesa genérica para Insumos;3551.42
+2024-2025;Trigo Tremez;25.0;582;2025-03-29;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3109.14
+2024-2025;Milho Safrinha;30.0;583;2025-06-07;receita;Venda Cooperativa;Receita de Milho Safrinha;56896.07
+2024-2025;Trigo Tremez;25.0;584;2025-03-23;despesa;Combustivel;Despesa genérica para Combustivel;4065.69
+2024-2025;Milho Safrinha;30.0;585;2024-10-11;receita;Venda Cooperativa;Receita de Milho Safrinha;51188.24
+2024-2025;Milho Safrinha;30.0;586;2025-04-27;receita;Venda Cooperativa;Receita de Milho Safrinha;140149.71
+2024-2025;Trigo Tremez;25.0;587;2024-11-01;despesa;Insumos;Despesa genérica para Insumos;2739.39
+2024-2025;Milho Safrinha;30.0;588;2024-10-03;despesa;Combustivel;Despesa genérica para Combustivel;3628.47
+2024-2025;Soja TMG 7062;50.5;589;2024-11-09;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3503.63
+2024-2025;Milho Safrinha;30.0;590;2025-01-18;despesa;Insumos;Despesa genérica para Insumos;3888.97
+2024-2025;Trigo Tremez;25.0;591;2024-08-23;receita;Venda Cooperativa;Receita de Trigo Tremez;72934.09
+2024-2025;Milho Safrinha;30.0;592;2025-06-01;despesa;Impostos;Despesa genérica para Impostos;2265.37
+2024-2025;Milho Safrinha;30.0;593;2025-05-17;despesa;Manutencao;Despesa genérica para Manutencao;1960.65
+2024-2025;Soja TMG 7062;50.5;594;2025-06-22;despesa;Impostos;Despesa genérica para Impostos;1436.08
+2024-2025;Trigo Tremez;25.0;595;2025-07-26;receita;Venda Direta;Receita de Trigo Tremez;88431.02
+2024-2025;Soja TMG 7062;50.5;596;2024-08-27;despesa;Manutencao;Despesa genérica para Manutencao;4656.93
+2024-2025;Trigo Tremez;25.0;597;2024-11-10;despesa;Combustivel;Despesa genérica para Combustivel;2201.69
+2024-2025;Soja TMG 7062;50.5;598;2024-10-30;receita;Venda Cooperativa;Receita de Soja TMG 7062;124938.51
+2024-2025;Milho Safrinha;30.0;599;2024-12-20;despesa;Manutencao;Despesa genérica para Manutencao;2829.18
+2024-2025;Soja TMG 7062;50.5;600;2025-07-14;receita;Venda Direta;Receita de Soja TMG 7062;69601.36
+2024-2025;Trigo Tremez;25.0;601;2025-05-21;receita;Venda Direta;Receita de Trigo Tremez;73443.66
+2024-2025;Soja TMG 7062;50.5;602;2024-09-22;receita;Venda Direta;Receita de Soja TMG 7062;93210.38
+2024-2025;Trigo Tremez;25.0;603;2025-06-30;despesa;Impostos;Despesa genérica para Impostos;2577.71
+2024-2025;Soja TMG 7062;50.5;604;2024-08-29;despesa;Combustivel;Despesa genérica para Combustivel;1524.86
+2024-2025;Soja TMG 7062;50.5;605;2024-11-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3503.67
+2024-2025;Soja TMG 7062;50.5;606;2025-03-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2941.67
+2024-2025;Soja TMG 7062;50.5;607;2025-06-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1590.1
+2024-2025;Milho Safrinha;30.0;608;2025-02-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3498.82
+2024-2025;Trigo Tremez;25.0;609;2025-01-15;receita;Venda Cooperativa;Receita de Trigo Tremez;114618.47
+2024-2025;Trigo Tremez;25.0;610;2025-01-03;despesa;Impostos;Despesa genérica para Impostos;1277.3
+2024-2025;Trigo Tremez;25.0;611;2024-09-24;receita;Venda Direta;Receita de Trigo Tremez;143590.02
+2024-2025;Milho Safrinha;30.0;612;2025-04-28;despesa;Combustivel;Despesa genérica para Combustivel;1420.23
+2024-2025;Soja TMG 7062;50.5;613;2025-05-25;receita;Venda Cooperativa;Receita de Soja TMG 7062;122827.72
+2024-2025;Soja TMG 7062;50.5;614;2025-05-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3407.81
+2024-2025;Milho Safrinha;30.0;615;2024-11-27;despesa;Insumos;Despesa genérica para Insumos;536.72
+2024-2025;Soja TMG 7062;50.5;616;2025-02-06;despesa;Combustivel;Despesa genérica para Combustivel;1106.3
+2024-2025;Trigo Tremez;25.0;617;2025-03-01;receita;Venda Direta;Receita de Trigo Tremez;69679.61
+2024-2025;Soja TMG 7062;50.5;618;2024-10-01;despesa;Insumos;Despesa genérica para Insumos;1334.28
+2024-2025;Trigo Tremez;25.0;619;2025-05-02;despesa;Combustivel;Despesa genérica para Combustivel;4955.47
+2024-2025;Trigo Tremez;25.0;620;2024-09-03;despesa;Impostos;Despesa genérica para Impostos;4028.87
+2024-2025;Milho Safrinha;30.0;621;2025-04-06;despesa;Manutencao;Despesa genérica para Manutencao;2627.2
+2024-2025;Milho Safrinha;30.0;622;2025-02-03;despesa;Combustivel;Despesa genérica para Combustivel;1409.41
+2024-2025;Soja TMG 7062;50.5;623;2024-12-21;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4164.12
+2024-2025;Trigo Tremez;25.0;624;2025-07-24;despesa;Impostos;Despesa genérica para Impostos;2403.66
+2024-2025;Trigo Tremez;25.0;625;2025-01-21;despesa;Manutencao;Despesa genérica para Manutencao;4950.96
+2024-2025;Trigo Tremez;25.0;626;2025-06-26;receita;Venda Direta;Receita de Trigo Tremez;128074.23
+2024-2025;Milho Safrinha;30.0;627;2024-08-17;despesa;Impostos;Despesa genérica para Impostos;4139.23
+2024-2025;Milho Safrinha;30.0;628;2025-06-29;receita;Venda Cooperativa;Receita de Milho Safrinha;49739.69
+2024-2025;Trigo Tremez;25.0;629;2025-06-18;receita;Venda Cooperativa;Receita de Trigo Tremez;53482.12
+2024-2025;Milho Safrinha;30.0;630;2025-05-12;receita;Venda Direta;Receita de Milho Safrinha;146312.3
+2024-2025;Milho Safrinha;30.0;631;2024-12-10;despesa;Insumos;Despesa genérica para Insumos;2732.61
+2024-2025;Soja TMG 7062;50.5;632;2024-10-31;receita;Venda Cooperativa;Receita de Soja TMG 7062;66176.29
+2024-2025;Milho Safrinha;30.0;633;2025-02-11;despesa;Insumos;Despesa genérica para Insumos;1867.04
+2024-2025;Trigo Tremez;25.0;634;2025-07-01;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1719.33
+2024-2025;Trigo Tremez;25.0;635;2025-01-10;despesa;Combustivel;Despesa genérica para Combustivel;4871.27
+2024-2025;Milho Safrinha;30.0;636;2025-05-10;receita;Venda Cooperativa;Receita de Milho Safrinha;138448.31
+2024-2025;Trigo Tremez;25.0;637;2024-10-25;despesa;Combustivel;Despesa genérica para Combustivel;4334.62
+2024-2025;Milho Safrinha;30.0;638;2025-07-13;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1745.11
+2024-2025;Trigo Tremez;25.0;639;2024-11-25;despesa;Mao de Obra;Despesa genérica para Mao de Obra;661.9
+2024-2025;Milho Safrinha;30.0;640;2025-03-08;despesa;Impostos;Despesa genérica para Impostos;720.6
+2024-2025;Milho Safrinha;30.0;641;2025-07-06;despesa;Mao de Obra;Despesa genérica para Mao de Obra;122.57
+2024-2025;Milho Safrinha;30.0;642;2024-09-17;despesa;Combustivel;Despesa genérica para Combustivel;3505.57
+2024-2025;Trigo Tremez;25.0;643;2025-03-28;receita;Venda Cooperativa;Receita de Trigo Tremez;127086.85
+2024-2025;Trigo Tremez;25.0;644;2024-12-01;despesa;Manutencao;Despesa genérica para Manutencao;2971.63
+2024-2025;Milho Safrinha;30.0;645;2024-11-12;receita;Venda Cooperativa;Receita de Milho Safrinha;127331.57
+2024-2025;Soja TMG 7062;50.5;646;2025-06-10;despesa;Insumos;Despesa genérica para Insumos;3393.29
+2024-2025;Milho Safrinha;30.0;647;2025-02-19;despesa;Insumos;Despesa genérica para Insumos;4178.58
+2024-2025;Trigo Tremez;25.0;648;2025-01-07;despesa;Insumos;Despesa genérica para Insumos;666.48
+2024-2025;Soja TMG 7062;50.5;649;2025-01-17;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2327.83
+2024-2025;Milho Safrinha;30.0;650;2025-03-13;despesa;Combustivel;Despesa genérica para Combustivel;4409.12
+2024-2025;Soja TMG 7062;50.5;651;2025-06-04;despesa;Insumos;Despesa genérica para Insumos;1219.11
+2024-2025;Milho Safrinha;30.0;652;2025-01-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3662.06
+2024-2025;Trigo Tremez;25.0;653;2024-10-06;despesa;Manutencao;Despesa genérica para Manutencao;3563.74
+2024-2025;Soja TMG 7062;50.5;654;2025-01-31;despesa;Impostos;Despesa genérica para Impostos;2260.41
+2024-2025;Soja TMG 7062;50.5;655;2025-06-16;receita;Venda Cooperativa;Receita de Soja TMG 7062;97428.6
+2024-2025;Soja TMG 7062;50.5;656;2024-10-27;despesa;Insumos;Despesa genérica para Insumos;4546.32
+2024-2025;Soja TMG 7062;50.5;657;2025-06-10;receita;Venda Direta;Receita de Soja TMG 7062;89325.87
+2024-2025;Milho Safrinha;30.0;658;2025-04-24;despesa;Insumos;Despesa genérica para Insumos;2554.45
+2024-2025;Trigo Tremez;25.0;659;2025-02-16;receita;Venda Direta;Receita de Trigo Tremez;11622.1
+2024-2025;Soja TMG 7062;50.5;660;2024-10-08;despesa;Manutencao;Despesa genérica para Manutencao;2982.02
+2024-2025;Soja TMG 7062;50.5;661;2024-09-13;receita;Venda Cooperativa;Receita de Soja TMG 7062;21065.44
+2024-2025;Soja TMG 7062;50.5;662;2025-02-25;despesa;Combustivel;Despesa genérica para Combustivel;2138.42
+2024-2025;Milho Safrinha;30.0;663;2024-12-14;despesa;Impostos;Despesa genérica para Impostos;181.61
+2024-2025;Trigo Tremez;25.0;664;2025-07-14;despesa;Mao de Obra;Despesa genérica para Mao de Obra;621.92
+2024-2025;Milho Safrinha;30.0;665;2024-08-14;despesa;Manutencao;Despesa genérica para Manutencao;2990.03
+2024-2025;Milho Safrinha;30.0;666;2025-05-05;despesa;Combustivel;Despesa genérica para Combustivel;306.48
+2024-2025;Soja TMG 7062;50.5;667;2024-11-19;despesa;Impostos;Despesa genérica para Impostos;1104.71
+2024-2025;Soja TMG 7062;50.5;668;2025-06-24;despesa;Impostos;Despesa genérica para Impostos;4686.68
+2024-2025;Milho Safrinha;30.0;669;2025-03-29;receita;Venda Direta;Receita de Milho Safrinha;60829.69
+2024-2025;Milho Safrinha;30.0;670;2025-07-03;receita;Venda Direta;Receita de Milho Safrinha;33726.52
+2024-2025;Trigo Tremez;25.0;671;2024-10-21;despesa;Combustivel;Despesa genérica para Combustivel;674.42
+2024-2025;Soja TMG 7062;50.5;672;2025-07-15;receita;Venda Cooperativa;Receita de Soja TMG 7062;137283.5
+2024-2025;Soja TMG 7062;50.5;673;2025-03-23;despesa;Combustivel;Despesa genérica para Combustivel;2530.92
+2024-2025;Trigo Tremez;25.0;674;2025-06-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1709.61
+2024-2025;Milho Safrinha;30.0;675;2025-06-30;despesa;Impostos;Despesa genérica para Impostos;2805.72
+2024-2025;Milho Safrinha;30.0;676;2024-09-16;despesa;Insumos;Despesa genérica para Insumos;1204.21
+2024-2025;Soja TMG 7062;50.5;677;2025-06-26;despesa;Mao de Obra;Despesa genérica para Mao de Obra;190.6
+2024-2025;Soja TMG 7062;50.5;678;2024-11-14;despesa;Combustivel;Despesa genérica para Combustivel;4565.34
+2024-2025;Soja TMG 7062;50.5;679;2025-06-17;receita;Venda Cooperativa;Receita de Soja TMG 7062;74679.65
+2024-2025;Trigo Tremez;25.0;680;2025-04-30;despesa;Impostos;Despesa genérica para Impostos;631.41
+2024-2025;Trigo Tremez;25.0;681;2025-07-26;receita;Venda Cooperativa;Receita de Trigo Tremez;47225.88
+2024-2025;Milho Safrinha;30.0;682;2025-06-10;despesa;Impostos;Despesa genérica para Impostos;3352.59
+2024-2025;Trigo Tremez;25.0;683;2025-01-13;despesa;Impostos;Despesa genérica para Impostos;3067.06
+2024-2025;Soja TMG 7062;50.5;684;2025-03-16;receita;Venda Cooperativa;Receita de Soja TMG 7062;56930.69
+2024-2025;Milho Safrinha;30.0;685;2025-01-06;despesa;Impostos;Despesa genérica para Impostos;1476.07
+2024-2025;Trigo Tremez;25.0;686;2025-05-30;receita;Venda Direta;Receita de Trigo Tremez;144477.14
+2024-2025;Soja TMG 7062;50.5;687;2025-05-18;despesa;Manutencao;Despesa genérica para Manutencao;4622.41
+2024-2025;Milho Safrinha;30.0;688;2025-01-29;receita;Venda Direta;Receita de Milho Safrinha;145338.7
+2024-2025;Milho Safrinha;30.0;689;2024-11-16;despesa;Insumos;Despesa genérica para Insumos;2823.21
+2024-2025;Milho Safrinha;30.0;690;2025-03-24;despesa;Impostos;Despesa genérica para Impostos;1013.97
+2024-2025;Milho Safrinha;30.0;691;2025-02-01;despesa;Insumos;Despesa genérica para Insumos;3367.09
+2024-2025;Trigo Tremez;25.0;692;2025-01-13;despesa;Manutencao;Despesa genérica para Manutencao;3248.69
+2024-2025;Trigo Tremez;25.0;693;2024-11-24;despesa;Manutencao;Despesa genérica para Manutencao;4903.63
+2024-2025;Milho Safrinha;30.0;694;2025-02-18;despesa;Combustivel;Despesa genérica para Combustivel;2448.79
+2024-2025;Soja TMG 7062;50.5;695;2025-01-02;receita;Venda Direta;Receita de Soja TMG 7062;72604.18
+2024-2025;Soja TMG 7062;50.5;696;2024-11-16;despesa;Impostos;Despesa genérica para Impostos;4734.77
+2024-2025;Soja TMG 7062;50.5;697;2025-07-09;despesa;Combustivel;Despesa genérica para Combustivel;2693.53
+2024-2025;Milho Safrinha;30.0;698;2025-05-17;despesa;Impostos;Despesa genérica para Impostos;389.25
+2024-2025;Soja TMG 7062;50.5;699;2024-09-05;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1109.11
+2024-2025;Milho Safrinha;30.0;700;2025-01-05;despesa;Manutencao;Despesa genérica para Manutencao;4553.16
+2024-2025;Trigo Tremez;25.0;701;2024-11-01;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3905.29
+2024-2025;Trigo Tremez;25.0;702;2025-03-27;despesa;Impostos;Despesa genérica para Impostos;200.56
+2024-2025;Milho Safrinha;30.0;703;2024-12-17;despesa;Impostos;Despesa genérica para Impostos;3660.34
+2024-2025;Soja TMG 7062;50.5;704;2024-08-08;despesa;Combustivel;Despesa genérica para Combustivel;946.55
+2024-2025;Soja TMG 7062;50.5;705;2025-02-04;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1991.72
+2024-2025;Milho Safrinha;30.0;706;2025-01-12;despesa;Combustivel;Despesa genérica para Combustivel;309.65
+2024-2025;Milho Safrinha;30.0;707;2025-07-17;despesa;Manutencao;Despesa genérica para Manutencao;2868.65
+2024-2025;Trigo Tremez;25.0;708;2024-12-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1404.58
+2024-2025;Milho Safrinha;30.0;709;2025-01-12;despesa;Insumos;Despesa genérica para Insumos;3489.98
+2024-2025;Trigo Tremez;25.0;710;2024-08-31;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2406.64
+2024-2025;Trigo Tremez;25.0;711;2024-10-19;receita;Venda Cooperativa;Receita de Trigo Tremez;114723.98
+2024-2025;Milho Safrinha;30.0;712;2024-10-14;receita;Venda Direta;Receita de Milho Safrinha;109922.05
+2024-2025;Milho Safrinha;30.0;713;2025-07-07;despesa;Impostos;Despesa genérica para Impostos;362.1
+2024-2025;Milho Safrinha;30.0;714;2025-07-25;despesa;Insumos;Despesa genérica para Insumos;888.8
+2024-2025;Soja TMG 7062;50.5;715;2024-09-29;despesa;Combustivel;Despesa genérica para Combustivel;4525.85
+2024-2025;Milho Safrinha;30.0;716;2024-08-11;despesa;Manutencao;Despesa genérica para Manutencao;3448.69
+2024-2025;Milho Safrinha;30.0;717;2024-10-23;despesa;Combustivel;Despesa genérica para Combustivel;2199.89
+2024-2025;Milho Safrinha;30.0;718;2025-06-26;receita;Venda Direta;Receita de Milho Safrinha;26762.4
+2024-2025;Trigo Tremez;25.0;719;2024-10-29;despesa;Manutencao;Despesa genérica para Manutencao;2958.05
+2024-2025;Soja TMG 7062;50.5;720;2025-01-20;receita;Venda Direta;Receita de Soja TMG 7062;32583.65
+2024-2025;Trigo Tremez;25.0;721;2024-10-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;432.48
+2024-2025;Trigo Tremez;25.0;722;2025-07-19;despesa;Impostos;Despesa genérica para Impostos;3169.26
+2024-2025;Trigo Tremez;25.0;723;2025-04-27;despesa;Insumos;Despesa genérica para Insumos;4278.94
+2024-2025;Trigo Tremez;25.0;724;2025-02-25;receita;Venda Direta;Receita de Trigo Tremez;126738.21
+2024-2025;Milho Safrinha;30.0;725;2024-11-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2256.39
+2024-2025;Soja TMG 7062;50.5;726;2024-08-09;despesa;Combustivel;Despesa genérica para Combustivel;4207.79
+2024-2025;Milho Safrinha;30.0;727;2025-05-31;despesa;Impostos;Despesa genérica para Impostos;2634.71
+2024-2025;Trigo Tremez;25.0;728;2025-07-17;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1574.78
+2024-2025;Milho Safrinha;30.0;729;2025-06-20;despesa;Insumos;Despesa genérica para Insumos;523.99
+2024-2025;Soja TMG 7062;50.5;730;2024-11-01;despesa;Manutencao;Despesa genérica para Manutencao;3312.68
+2024-2025;Trigo Tremez;25.0;731;2025-04-09;receita;Venda Cooperativa;Receita de Trigo Tremez;25129.12
+2024-2025;Trigo Tremez;25.0;732;2025-06-06;despesa;Combustivel;Despesa genérica para Combustivel;4756.9
+2024-2025;Soja TMG 7062;50.5;733;2025-03-30;despesa;Combustivel;Despesa genérica para Combustivel;1381.98
+2024-2025;Soja TMG 7062;50.5;734;2025-01-17;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3924.39
+2024-2025;Trigo Tremez;25.0;735;2025-02-22;despesa;Manutencao;Despesa genérica para Manutencao;2352.03
+2024-2025;Milho Safrinha;30.0;736;2025-06-23;despesa;Manutencao;Despesa genérica para Manutencao;4227.82
+2024-2025;Trigo Tremez;25.0;737;2025-02-04;despesa;Manutencao;Despesa genérica para Manutencao;2895.97
+2024-2025;Milho Safrinha;30.0;738;2025-07-02;receita;Venda Cooperativa;Receita de Milho Safrinha;14818.98
+2024-2025;Soja TMG 7062;50.5;739;2025-07-04;receita;Venda Cooperativa;Receita de Soja TMG 7062;121249.3
+2024-2025;Soja TMG 7062;50.5;740;2025-02-08;despesa;Manutencao;Despesa genérica para Manutencao;1539.35
+2024-2025;Trigo Tremez;25.0;741;2025-07-17;despesa;Impostos;Despesa genérica para Impostos;4604.28
+2024-2025;Soja TMG 7062;50.5;742;2024-08-16;despesa;Insumos;Despesa genérica para Insumos;4057.95
+2024-2025;Milho Safrinha;30.0;743;2025-07-09;receita;Venda Direta;Receita de Milho Safrinha;12097.68
+2024-2025;Soja TMG 7062;50.5;744;2024-10-04;despesa;Manutencao;Despesa genérica para Manutencao;647.57
+2024-2025;Soja TMG 7062;50.5;745;2025-07-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4568.63
+2024-2025;Trigo Tremez;25.0;746;2025-01-03;despesa;Insumos;Despesa genérica para Insumos;1303.99
+2024-2025;Soja TMG 7062;50.5;747;2024-08-19;despesa;Manutencao;Despesa genérica para Manutencao;3033.93
+2024-2025;Trigo Tremez;25.0;748;2025-05-17;despesa;Impostos;Despesa genérica para Impostos;3282.56
+2024-2025;Soja TMG 7062;50.5;749;2025-04-21;despesa;Manutencao;Despesa genérica para Manutencao;2793.63
+2024-2025;Soja TMG 7062;50.5;750;2024-09-07;despesa;Combustivel;Despesa genérica para Combustivel;4840.8
+2024-2025;Trigo Tremez;25.0;751;2025-04-29;despesa;Combustivel;Despesa genérica para Combustivel;3891.42
+2024-2025;Trigo Tremez;25.0;752;2025-02-03;despesa;Combustivel;Despesa genérica para Combustivel;1285.58
+2024-2025;Soja TMG 7062;50.5;753;2024-12-20;receita;Venda Cooperativa;Receita de Soja TMG 7062;93917.23
+2024-2025;Soja TMG 7062;50.5;754;2024-09-17;receita;Venda Cooperativa;Receita de Soja TMG 7062;122069.78
+2024-2025;Trigo Tremez;25.0;755;2025-04-15;receita;Venda Direta;Receita de Trigo Tremez;136489.03
+2024-2025;Trigo Tremez;25.0;756;2025-03-05;despesa;Manutencao;Despesa genérica para Manutencao;747.29
+2024-2025;Trigo Tremez;25.0;757;2024-12-31;despesa;Impostos;Despesa genérica para Impostos;3567.91
+2024-2025;Trigo Tremez;25.0;758;2024-12-04;despesa;Manutencao;Despesa genérica para Manutencao;4602.03
+2024-2025;Trigo Tremez;25.0;759;2025-03-30;despesa;Combustivel;Despesa genérica para Combustivel;4058.18
+2024-2025;Milho Safrinha;30.0;760;2025-07-27;receita;Venda Direta;Receita de Milho Safrinha;52803.01
+2024-2025;Soja TMG 7062;50.5;761;2025-02-11;despesa;Manutencao;Despesa genérica para Manutencao;1355.84
+2024-2025;Trigo Tremez;25.0;762;2024-11-09;despesa;Insumos;Despesa genérica para Insumos;4843.61
+2024-2025;Milho Safrinha;30.0;763;2025-06-30;despesa;Combustivel;Despesa genérica para Combustivel;1959.47
+2024-2025;Soja TMG 7062;50.5;764;2024-08-18;despesa;Impostos;Despesa genérica para Impostos;3367.11
+2024-2025;Soja TMG 7062;50.5;765;2025-04-14;despesa;Impostos;Despesa genérica para Impostos;2625.29
+2024-2025;Milho Safrinha;30.0;766;2025-07-13;despesa;Combustivel;Despesa genérica para Combustivel;242.09
+2024-2025;Trigo Tremez;25.0;767;2024-08-31;despesa;Insumos;Despesa genérica para Insumos;1272.79
+2024-2025;Trigo Tremez;25.0;768;2024-11-23;despesa;Combustivel;Despesa genérica para Combustivel;4417.71
+2024-2025;Milho Safrinha;30.0;769;2024-10-05;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2599.63
+2024-2025;Soja TMG 7062;50.5;770;2024-08-13;despesa;Manutencao;Despesa genérica para Manutencao;3418.16
+2024-2025;Milho Safrinha;30.0;771;2025-05-17;despesa;Combustivel;Despesa genérica para Combustivel;3496.79
+2024-2025;Trigo Tremez;25.0;772;2025-01-04;despesa;Manutencao;Despesa genérica para Manutencao;4230.8
+2024-2025;Milho Safrinha;30.0;773;2025-03-30;despesa;Impostos;Despesa genérica para Impostos;3298.62
+2024-2025;Soja TMG 7062;50.5;774;2024-12-15;despesa;Manutencao;Despesa genérica para Manutencao;4365.1
+2024-2025;Soja TMG 7062;50.5;775;2025-05-11;receita;Venda Direta;Receita de Soja TMG 7062;140364.17
+2024-2025;Trigo Tremez;25.0;776;2024-11-22;receita;Venda Cooperativa;Receita de Trigo Tremez;72693.12
+2024-2025;Soja TMG 7062;50.5;777;2024-09-10;receita;Venda Cooperativa;Receita de Soja TMG 7062;70530.66
+2024-2025;Trigo Tremez;25.0;778;2024-08-08;receita;Venda Cooperativa;Receita de Trigo Tremez;101510.56
+2024-2025;Milho Safrinha;30.0;779;2024-12-14;receita;Venda Direta;Receita de Milho Safrinha;103781.94
+2024-2025;Soja TMG 7062;50.5;780;2025-06-02;despesa;Impostos;Despesa genérica para Impostos;1898.86
+2024-2025;Trigo Tremez;25.0;781;2024-08-22;receita;Venda Cooperativa;Receita de Trigo Tremez;32824.94
+2024-2025;Trigo Tremez;25.0;782;2024-10-20;despesa;Manutencao;Despesa genérica para Manutencao;642.96
+2024-2025;Soja TMG 7062;50.5;783;2024-10-11;receita;Venda Direta;Receita de Soja TMG 7062;43432.77
+2024-2025;Milho Safrinha;30.0;784;2024-12-31;despesa;Impostos;Despesa genérica para Impostos;2257.95
+2024-2025;Soja TMG 7062;50.5;785;2025-04-17;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4264.21
+2024-2025;Milho Safrinha;30.0;786;2024-12-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1394.45
+2024-2025;Milho Safrinha;30.0;787;2025-03-08;despesa;Manutencao;Despesa genérica para Manutencao;3587.14
+2024-2025;Milho Safrinha;30.0;788;2025-03-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2000.61
+2024-2025;Trigo Tremez;25.0;789;2024-10-10;receita;Venda Direta;Receita de Trigo Tremez;103844.79
+2024-2025;Milho Safrinha;30.0;790;2024-08-21;despesa;Insumos;Despesa genérica para Insumos;3742.08
+2024-2025;Trigo Tremez;25.0;791;2024-11-05;despesa;Manutencao;Despesa genérica para Manutencao;661.86
+2024-2025;Trigo Tremez;25.0;792;2025-03-16;despesa;Manutencao;Despesa genérica para Manutencao;998.72
+2024-2025;Soja TMG 7062;50.5;793;2024-09-02;despesa;Impostos;Despesa genérica para Impostos;1180.15
+2024-2025;Trigo Tremez;25.0;794;2025-04-01;despesa;Combustivel;Despesa genérica para Combustivel;4869.23
+2024-2025;Soja TMG 7062;50.5;795;2024-12-17;despesa;Insumos;Despesa genérica para Insumos;3884.32
+2024-2025;Milho Safrinha;30.0;796;2024-10-05;despesa;Insumos;Despesa genérica para Insumos;1511.22
+2024-2025;Milho Safrinha;30.0;797;2024-11-16;receita;Venda Cooperativa;Receita de Milho Safrinha;125998.29
+2024-2025;Trigo Tremez;25.0;798;2025-06-01;despesa;Insumos;Despesa genérica para Insumos;2564.99
+2024-2025;Milho Safrinha;30.0;799;2025-05-26;despesa;Combustivel;Despesa genérica para Combustivel;1912.52
+2024-2025;Soja TMG 7062;50.5;800;2025-05-22;despesa;Impostos;Despesa genérica para Impostos;4131.89
+2024-2025;Trigo Tremez;25.0;801;2024-11-26;despesa;Manutencao;Despesa genérica para Manutencao;2701.3
+2024-2025;Milho Safrinha;30.0;802;2024-09-13;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2638.86
+2024-2025;Trigo Tremez;25.0;803;2025-05-31;despesa;Combustivel;Despesa genérica para Combustivel;2690.99
+2024-2025;Milho Safrinha;30.0;804;2025-01-31;despesa;Manutencao;Despesa genérica para Manutencao;1922.34
+2024-2025;Soja TMG 7062;50.5;805;2024-10-01;despesa;Insumos;Despesa genérica para Insumos;4189.6
+2024-2025;Trigo Tremez;25.0;806;2024-12-01;receita;Venda Cooperativa;Receita de Trigo Tremez;87563.28
+2024-2025;Milho Safrinha;30.0;807;2024-12-01;receita;Venda Direta;Receita de Milho Safrinha;100577.57
+2024-2025;Trigo Tremez;25.0;808;2025-04-12;despesa;Manutencao;Despesa genérica para Manutencao;4198.34
+2024-2025;Soja TMG 7062;50.5;809;2024-08-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4974.77
+2024-2025;Milho Safrinha;30.0;810;2025-05-11;despesa;Manutencao;Despesa genérica para Manutencao;1909.98
+2024-2025;Trigo Tremez;25.0;811;2025-04-29;receita;Venda Cooperativa;Receita de Trigo Tremez;23450.96
+2024-2025;Trigo Tremez;25.0;812;2025-06-03;receita;Venda Cooperativa;Receita de Trigo Tremez;13065.71
+2024-2025;Soja TMG 7062;50.5;813;2025-03-29;despesa;Mao de Obra;Despesa genérica para Mao de Obra;668.72
+2024-2025;Soja TMG 7062;50.5;814;2025-05-27;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2722.02
+2024-2025;Trigo Tremez;25.0;815;2024-08-22;despesa;Combustivel;Despesa genérica para Combustivel;195.19
+2024-2025;Soja TMG 7062;50.5;816;2025-03-01;despesa;Manutencao;Despesa genérica para Manutencao;4428.87
+2024-2025;Soja TMG 7062;50.5;817;2024-09-13;receita;Venda Direta;Receita de Soja TMG 7062;123895.03
+2024-2025;Soja TMG 7062;50.5;818;2025-02-24;despesa;Impostos;Despesa genérica para Impostos;1652.44
+2024-2025;Soja TMG 7062;50.5;819;2025-06-30;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1782.33
+2024-2025;Soja TMG 7062;50.5;820;2024-09-02;despesa;Insumos;Despesa genérica para Insumos;2158.51
+2024-2025;Soja TMG 7062;50.5;821;2025-01-01;despesa;Manutencao;Despesa genérica para Manutencao;898.43
+2024-2025;Trigo Tremez;25.0;822;2025-07-14;receita;Venda Cooperativa;Receita de Trigo Tremez;66907.75
+2024-2025;Milho Safrinha;30.0;823;2025-03-31;despesa;Manutencao;Despesa genérica para Manutencao;2631.99
+2024-2025;Milho Safrinha;30.0;824;2025-01-24;despesa;Manutencao;Despesa genérica para Manutencao;1827.42
+2024-2025;Soja TMG 7062;50.5;825;2025-07-01;receita;Venda Cooperativa;Receita de Soja TMG 7062;31199.93
+2024-2025;Trigo Tremez;25.0;826;2025-02-24;receita;Venda Cooperativa;Receita de Trigo Tremez;76688.44
+2024-2025;Milho Safrinha;30.0;827;2025-03-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4248.98
+2024-2025;Milho Safrinha;30.0;828;2024-12-16;despesa;Combustivel;Despesa genérica para Combustivel;2176.65
+2024-2025;Milho Safrinha;30.0;829;2024-10-10;despesa;Combustivel;Despesa genérica para Combustivel;106.34
+2024-2025;Soja TMG 7062;50.5;830;2025-01-19;despesa;Insumos;Despesa genérica para Insumos;2564.95
+2024-2025;Soja TMG 7062;50.5;831;2024-10-07;despesa;Impostos;Despesa genérica para Impostos;2796.31
+2024-2025;Trigo Tremez;25.0;832;2025-01-14;despesa;Combustivel;Despesa genérica para Combustivel;2559.75
+2024-2025;Trigo Tremez;25.0;833;2024-12-19;despesa;Impostos;Despesa genérica para Impostos;884.83
+2024-2025;Soja TMG 7062;50.5;834;2025-01-04;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3010.53
+2024-2025;Trigo Tremez;25.0;835;2025-06-09;despesa;Insumos;Despesa genérica para Insumos;2951.59
+2024-2025;Soja TMG 7062;50.5;836;2024-08-08;despesa;Manutencao;Despesa genérica para Manutencao;3831.21
+2024-2025;Soja TMG 7062;50.5;837;2024-11-14;despesa;Manutencao;Despesa genérica para Manutencao;735.33
+2024-2025;Trigo Tremez;25.0;838;2024-10-29;receita;Venda Cooperativa;Receita de Trigo Tremez;50166.32
+2024-2025;Milho Safrinha;30.0;839;2024-09-14;despesa;Impostos;Despesa genérica para Impostos;1505.76
+2024-2025;Trigo Tremez;25.0;840;2025-04-10;despesa;Impostos;Despesa genérica para Impostos;1943.57
+2024-2025;Milho Safrinha;30.0;841;2024-10-18;despesa;Manutencao;Despesa genérica para Manutencao;1043.75
+2024-2025;Trigo Tremez;25.0;842;2024-10-12;despesa;Manutencao;Despesa genérica para Manutencao;260.78
+2024-2025;Soja TMG 7062;50.5;843;2025-06-03;receita;Venda Direta;Receita de Soja TMG 7062;120064.98
+2024-2025;Soja TMG 7062;50.5;844;2025-02-10;despesa;Impostos;Despesa genérica para Impostos;4414.17
+2024-2025;Milho Safrinha;30.0;845;2025-04-22;despesa;Combustivel;Despesa genérica para Combustivel;265.28
+2024-2025;Milho Safrinha;30.0;846;2025-04-09;despesa;Insumos;Despesa genérica para Insumos;4260.3
+2024-2025;Soja TMG 7062;50.5;847;2024-11-07;receita;Venda Cooperativa;Receita de Soja TMG 7062;86429.03
+2024-2025;Trigo Tremez;25.0;848;2025-01-14;despesa;Insumos;Despesa genérica para Insumos;3372.19
+2024-2025;Milho Safrinha;30.0;849;2024-08-10;receita;Venda Direta;Receita de Milho Safrinha;112437.82
+2024-2025;Trigo Tremez;25.0;850;2025-05-24;despesa;Impostos;Despesa genérica para Impostos;1669.53
+2024-2025;Milho Safrinha;30.0;851;2024-08-14;despesa;Impostos;Despesa genérica para Impostos;4071.65
+2024-2025;Milho Safrinha;30.0;852;2024-11-01;receita;Venda Cooperativa;Receita de Milho Safrinha;108389.68
+2024-2025;Milho Safrinha;30.0;853;2025-05-02;despesa;Impostos;Despesa genérica para Impostos;2174.23
+2024-2025;Trigo Tremez;25.0;854;2025-04-15;despesa;Insumos;Despesa genérica para Insumos;787.95
+2024-2025;Milho Safrinha;30.0;855;2025-03-20;despesa;Combustivel;Despesa genérica para Combustivel;767.03
+2024-2025;Soja TMG 7062;50.5;856;2025-07-17;despesa;Insumos;Despesa genérica para Insumos;4474.32
+2024-2025;Trigo Tremez;25.0;857;2025-07-17;despesa;Impostos;Despesa genérica para Impostos;4707.49
+2024-2025;Milho Safrinha;30.0;858;2025-02-21;despesa;Insumos;Despesa genérica para Insumos;2309.95
+2024-2025;Trigo Tremez;25.0;859;2025-06-13;despesa;Manutencao;Despesa genérica para Manutencao;2411.81
+2024-2025;Trigo Tremez;25.0;860;2025-01-07;despesa;Impostos;Despesa genérica para Impostos;3848.13
+2024-2025;Soja TMG 7062;50.5;861;2024-12-05;receita;Venda Direta;Receita de Soja TMG 7062;56838.88
+2024-2025;Milho Safrinha;30.0;862;2025-04-03;despesa;Manutencao;Despesa genérica para Manutencao;3753.45
+2024-2025;Soja TMG 7062;50.5;863;2024-12-19;despesa;Combustivel;Despesa genérica para Combustivel;3193.28
+2024-2025;Trigo Tremez;25.0;864;2025-04-22;despesa;Combustivel;Despesa genérica para Combustivel;2329.8
+2024-2025;Soja TMG 7062;50.5;865;2024-08-09;despesa;Impostos;Despesa genérica para Impostos;4510.1
+2024-2025;Soja TMG 7062;50.5;866;2025-05-14;despesa;Mao de Obra;Despesa genérica para Mao de Obra;828.82
+2024-2025;Soja TMG 7062;50.5;867;2025-01-30;despesa;Combustivel;Despesa genérica para Combustivel;4325.19
+2024-2025;Trigo Tremez;25.0;868;2024-12-22;despesa;Manutencao;Despesa genérica para Manutencao;4365.12
+2024-2025;Trigo Tremez;25.0;869;2024-09-28;despesa;Impostos;Despesa genérica para Impostos;2689.46
+2024-2025;Milho Safrinha;30.0;870;2024-12-03;despesa;Impostos;Despesa genérica para Impostos;4519.16
+2024-2025;Soja TMG 7062;50.5;871;2025-04-11;despesa;Impostos;Despesa genérica para Impostos;1396.34
+2024-2025;Trigo Tremez;25.0;872;2024-12-04;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3339.17
+2024-2025;Milho Safrinha;30.0;873;2025-06-20;despesa;Insumos;Despesa genérica para Insumos;2917.74
+2024-2025;Trigo Tremez;25.0;874;2024-11-25;despesa;Combustivel;Despesa genérica para Combustivel;2368.44
+2024-2025;Milho Safrinha;30.0;875;2025-03-02;receita;Venda Cooperativa;Receita de Milho Safrinha;37748.91
+2024-2025;Trigo Tremez;25.0;876;2025-04-25;despesa;Combustivel;Despesa genérica para Combustivel;2397.84
+2024-2025;Trigo Tremez;25.0;877;2025-07-04;receita;Venda Cooperativa;Receita de Trigo Tremez;27838.57
+2024-2025;Milho Safrinha;30.0;878;2024-12-26;receita;Venda Cooperativa;Receita de Milho Safrinha;74888.79
+2024-2025;Trigo Tremez;25.0;879;2024-10-16;despesa;Insumos;Despesa genérica para Insumos;2474.37
+2024-2025;Soja TMG 7062;50.5;880;2025-03-11;receita;Venda Direta;Receita de Soja TMG 7062;39510.75
+2024-2025;Milho Safrinha;30.0;881;2025-05-18;despesa;Manutencao;Despesa genérica para Manutencao;4529.66
+2024-2025;Trigo Tremez;25.0;882;2024-12-26;receita;Venda Direta;Receita de Trigo Tremez;25580.21
+2024-2025;Soja TMG 7062;50.5;883;2025-07-04;despesa;Impostos;Despesa genérica para Impostos;659.51
+2024-2025;Milho Safrinha;30.0;884;2024-10-11;receita;Venda Direta;Receita de Milho Safrinha;124899.21
+2024-2025;Soja TMG 7062;50.5;885;2025-06-26;despesa;Combustivel;Despesa genérica para Combustivel;2783.17
+2024-2025;Trigo Tremez;25.0;886;2025-07-16;despesa;Manutencao;Despesa genérica para Manutencao;605.16
+2024-2025;Soja TMG 7062;50.5;887;2025-07-31;receita;Venda Cooperativa;Receita de Soja TMG 7062;137485.78
+2024-2025;Milho Safrinha;30.0;888;2025-05-31;despesa;Insumos;Despesa genérica para Insumos;794.76
+2024-2025;Trigo Tremez;25.0;889;2025-03-26;receita;Venda Direta;Receita de Trigo Tremez;78131.11
+2024-2025;Milho Safrinha;30.0;890;2024-09-12;receita;Venda Direta;Receita de Milho Safrinha;19634.63
+2024-2025;Milho Safrinha;30.0;891;2025-06-28;receita;Venda Cooperativa;Receita de Milho Safrinha;131594.45
+2024-2025;Soja TMG 7062;50.5;892;2025-03-25;despesa;Impostos;Despesa genérica para Impostos;175.42
+2024-2025;Soja TMG 7062;50.5;893;2024-11-20;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2008.85
+2024-2025;Milho Safrinha;30.0;894;2024-12-06;despesa;Insumos;Despesa genérica para Insumos;4487.92
+2024-2025;Trigo Tremez;25.0;895;2025-05-26;despesa;Insumos;Despesa genérica para Insumos;1376.18
+2024-2025;Soja TMG 7062;50.5;896;2025-01-26;despesa;Insumos;Despesa genérica para Insumos;4289.92
+2024-2025;Milho Safrinha;30.0;897;2025-02-04;despesa;Combustivel;Despesa genérica para Combustivel;4819.71
+2024-2025;Milho Safrinha;30.0;898;2024-12-29;despesa;Impostos;Despesa genérica para Impostos;2269.41
+2024-2025;Soja TMG 7062;50.5;899;2025-07-06;despesa;Manutencao;Despesa genérica para Manutencao;739.86
+2024-2025;Trigo Tremez;25.0;900;2025-06-25;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2846.49
+2024-2025;Trigo Tremez;25.0;901;2024-09-05;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1840.27
+2024-2025;Milho Safrinha;30.0;902;2025-02-05;despesa;Impostos;Despesa genérica para Impostos;1323.08
+2024-2025;Milho Safrinha;30.0;903;2024-09-16;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1545.29
+2024-2025;Milho Safrinha;30.0;904;2025-06-30;despesa;Combustivel;Despesa genérica para Combustivel;3028.07
+2024-2025;Trigo Tremez;25.0;905;2025-04-11;receita;Venda Direta;Receita de Trigo Tremez;142369.04
+2024-2025;Trigo Tremez;25.0;906;2025-04-16;despesa;Combustivel;Despesa genérica para Combustivel;3844.17
+2024-2025;Soja TMG 7062;50.5;907;2025-05-22;despesa;Insumos;Despesa genérica para Insumos;2923.14
+2024-2025;Soja TMG 7062;50.5;908;2025-07-02;despesa;Combustivel;Despesa genérica para Combustivel;1248.73
+2024-2025;Soja TMG 7062;50.5;909;2025-01-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3647.73
+2024-2025;Milho Safrinha;30.0;910;2024-09-28;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4615.78
+2024-2025;Milho Safrinha;30.0;911;2025-05-14;despesa;Combustivel;Despesa genérica para Combustivel;826.48
+2024-2025;Soja TMG 7062;50.5;912;2025-06-16;despesa;Impostos;Despesa genérica para Impostos;2597.29
+2024-2025;Soja TMG 7062;50.5;913;2025-04-07;despesa;Manutencao;Despesa genérica para Manutencao;2202.76
+2024-2025;Soja TMG 7062;50.5;914;2025-05-22;receita;Venda Direta;Receita de Soja TMG 7062;16109.38
+2024-2025;Soja TMG 7062;50.5;915;2025-02-21;despesa;Manutencao;Despesa genérica para Manutencao;4189.42
+2024-2025;Trigo Tremez;25.0;916;2024-11-24;despesa;Impostos;Despesa genérica para Impostos;4812.68
+2024-2025;Milho Safrinha;30.0;917;2024-12-03;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3448.17
+2024-2025;Milho Safrinha;30.0;918;2025-07-27;receita;Venda Cooperativa;Receita de Milho Safrinha;36769.83
+2024-2025;Soja TMG 7062;50.5;919;2024-10-05;despesa;Manutencao;Despesa genérica para Manutencao;566.17
+2024-2025;Trigo Tremez;25.0;920;2024-10-09;receita;Venda Cooperativa;Receita de Trigo Tremez;41875.74
+2024-2025;Milho Safrinha;30.0;921;2025-05-13;receita;Venda Cooperativa;Receita de Milho Safrinha;43425.74
+2024-2025;Milho Safrinha;30.0;922;2024-10-20;despesa;Insumos;Despesa genérica para Insumos;3372.93
+2024-2025;Trigo Tremez;25.0;923;2025-05-29;despesa;Insumos;Despesa genérica para Insumos;1179.12
+2024-2025;Soja TMG 7062;50.5;924;2025-04-23;despesa;Mao de Obra;Despesa genérica para Mao de Obra;249.24
+2024-2025;Trigo Tremez;25.0;925;2024-11-19;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2261.54
+2024-2025;Milho Safrinha;30.0;926;2025-05-18;despesa;Impostos;Despesa genérica para Impostos;4829.34
+2024-2025;Trigo Tremez;25.0;927;2025-06-05;despesa;Manutencao;Despesa genérica para Manutencao;1449.64
+2024-2025;Trigo Tremez;25.0;928;2025-04-24;despesa;Impostos;Despesa genérica para Impostos;3365.51
+2024-2025;Milho Safrinha;30.0;929;2025-03-21;despesa;Combustivel;Despesa genérica para Combustivel;3396.43
+2024-2025;Soja TMG 7062;50.5;930;2024-08-07;despesa;Insumos;Despesa genérica para Insumos;580.59
+2024-2025;Soja TMG 7062;50.5;931;2025-05-31;despesa;Manutencao;Despesa genérica para Manutencao;2994.55
+2024-2025;Trigo Tremez;25.0;932;2025-01-24;receita;Venda Direta;Receita de Trigo Tremez;41201.75
+2024-2025;Soja TMG 7062;50.5;933;2025-07-19;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2523.62
+2024-2025;Soja TMG 7062;50.5;934;2025-05-19;receita;Venda Direta;Receita de Soja TMG 7062;20756.7
+2024-2025;Trigo Tremez;25.0;935;2025-05-29;despesa;Insumos;Despesa genérica para Insumos;976.18
+2024-2025;Soja TMG 7062;50.5;936;2025-02-19;despesa;Insumos;Despesa genérica para Insumos;2704.91
+2024-2025;Trigo Tremez;25.0;937;2025-02-18;despesa;Manutencao;Despesa genérica para Manutencao;2425.87
+2024-2025;Milho Safrinha;30.0;938;2024-08-22;receita;Venda Direta;Receita de Milho Safrinha;17713.49
+2024-2025;Soja TMG 7062;50.5;939;2025-03-18;despesa;Insumos;Despesa genérica para Insumos;141.39
+2024-2025;Milho Safrinha;30.0;940;2024-11-03;despesa;Insumos;Despesa genérica para Insumos;3197.43
+2024-2025;Soja TMG 7062;50.5;941;2024-12-09;receita;Venda Cooperativa;Receita de Soja TMG 7062;16491.84
+2024-2025;Milho Safrinha;30.0;942;2025-02-13;receita;Venda Direta;Receita de Milho Safrinha;18456.42
+2024-2025;Soja TMG 7062;50.5;943;2025-05-18;despesa;Impostos;Despesa genérica para Impostos;4571.9
+2024-2025;Milho Safrinha;30.0;944;2024-09-09;despesa;Combustivel;Despesa genérica para Combustivel;510.68
+2024-2025;Trigo Tremez;25.0;945;2025-07-02;despesa;Combustivel;Despesa genérica para Combustivel;1020.33
+2024-2025;Trigo Tremez;25.0;946;2025-07-18;receita;Venda Direta;Receita de Trigo Tremez;32448.57
+2024-2025;Soja TMG 7062;50.5;947;2024-11-05;despesa;Impostos;Despesa genérica para Impostos;2060.35
+2024-2025;Milho Safrinha;30.0;948;2024-10-25;despesa;Impostos;Despesa genérica para Impostos;1722.46
+2024-2025;Milho Safrinha;30.0;949;2024-08-15;despesa;Combustivel;Despesa genérica para Combustivel;1949.21
+2024-2025;Trigo Tremez;25.0;950;2024-08-10;despesa;Combustivel;Despesa genérica para Combustivel;599.79
+2024-2025;Trigo Tremez;25.0;951;2024-09-04;receita;Venda Direta;Receita de Trigo Tremez;105590.26
+2024-2025;Milho Safrinha;30.0;952;2025-01-21;despesa;Combustivel;Despesa genérica para Combustivel;1663.25
+2024-2025;Trigo Tremez;25.0;953;2025-06-20;receita;Venda Cooperativa;Receita de Trigo Tremez;64013.24
+2024-2025;Trigo Tremez;25.0;954;2025-05-04;receita;Venda Direta;Receita de Trigo Tremez;23408.98
+2024-2025;Soja TMG 7062;50.5;955;2025-07-14;receita;Venda Direta;Receita de Soja TMG 7062;87443.02
+2024-2025;Soja TMG 7062;50.5;956;2024-08-23;despesa;Combustivel;Despesa genérica para Combustivel;3675.38
+2024-2025;Soja TMG 7062;50.5;957;2024-08-12;despesa;Impostos;Despesa genérica para Impostos;3792.26
+2024-2025;Milho Safrinha;30.0;958;2024-12-01;receita;Venda Direta;Receita de Milho Safrinha;68244.58
+2024-2025;Trigo Tremez;25.0;959;2025-06-18;despesa;Impostos;Despesa genérica para Impostos;500.56
+2024-2025;Soja TMG 7062;50.5;960;2025-03-19;receita;Venda Direta;Receita de Soja TMG 7062;19032.93
+2024-2025;Milho Safrinha;30.0;961;2024-08-14;receita;Venda Cooperativa;Receita de Milho Safrinha;127176.92
+2024-2025;Trigo Tremez;25.0;962;2024-10-19;despesa;Mao de Obra;Despesa genérica para Mao de Obra;948.68
+2024-2025;Soja TMG 7062;50.5;963;2024-08-25;despesa;Combustivel;Despesa genérica para Combustivel;813.31
+2024-2025;Soja TMG 7062;50.5;964;2025-01-19;receita;Venda Cooperativa;Receita de Soja TMG 7062;105314.44
+2024-2025;Soja TMG 7062;50.5;965;2025-05-07;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2400.67
+2024-2025;Trigo Tremez;25.0;966;2024-10-23;despesa;Impostos;Despesa genérica para Impostos;2338.45
+2024-2025;Trigo Tremez;25.0;967;2025-06-29;despesa;Mao de Obra;Despesa genérica para Mao de Obra;4020.65
+2024-2025;Soja TMG 7062;50.5;968;2024-11-20;despesa;Impostos;Despesa genérica para Impostos;976.48
+2024-2025;Soja TMG 7062;50.5;969;2025-06-08;despesa;Mao de Obra;Despesa genérica para Mao de Obra;1709.36
+2024-2025;Trigo Tremez;25.0;970;2025-06-05;despesa;Manutencao;Despesa genérica para Manutencao;3055.51
+2024-2025;Milho Safrinha;30.0;971;2025-05-22;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2755.45
+2024-2025;Soja TMG 7062;50.5;972;2024-12-25;receita;Venda Cooperativa;Receita de Soja TMG 7062;128266.39
+2024-2025;Milho Safrinha;30.0;973;2025-03-18;despesa;Combustivel;Despesa genérica para Combustivel;1439.73
+2024-2025;Milho Safrinha;30.0;974;2025-01-30;despesa;Mao de Obra;Despesa genérica para Mao de Obra;129.86
+2024-2025;Milho Safrinha;30.0;975;2024-09-29;despesa;Manutencao;Despesa genérica para Manutencao;2325.43
+2024-2025;Trigo Tremez;25.0;976;2025-07-19;receita;Venda Cooperativa;Receita de Trigo Tremez;115821.47
+2024-2025;Soja TMG 7062;50.5;977;2025-02-10;despesa;Insumos;Despesa genérica para Insumos;4825.53
+2024-2025;Soja TMG 7062;50.5;978;2025-02-02;despesa;Combustivel;Despesa genérica para Combustivel;1091.88
+2024-2025;Trigo Tremez;25.0;979;2024-10-28;despesa;Combustivel;Despesa genérica para Combustivel;1609.28
+2024-2025;Milho Safrinha;30.0;980;2025-07-20;despesa;Mao de Obra;Despesa genérica para Mao de Obra;876.73
+2024-2025;Soja TMG 7062;50.5;981;2024-12-06;despesa;Insumos;Despesa genérica para Insumos;2878.72
+2024-2025;Milho Safrinha;30.0;982;2024-09-14;despesa;Combustivel;Despesa genérica para Combustivel;748.83
+2024-2025;Soja TMG 7062;50.5;983;2025-06-29;despesa;Insumos;Despesa genérica para Insumos;1013.66
+2024-2025;Trigo Tremez;25.0;984;2024-09-07;receita;Venda Cooperativa;Receita de Trigo Tremez;18668.03
+2024-2025;Soja TMG 7062;50.5;985;2025-02-14;despesa;Manutencao;Despesa genérica para Manutencao;1756.54
+2024-2025;Milho Safrinha;30.0;986;2025-02-04;despesa;Insumos;Despesa genérica para Insumos;2498.13
+2024-2025;Trigo Tremez;25.0;987;2025-04-23;despesa;Manutencao;Despesa genérica para Manutencao;4921.21
+2024-2025;Trigo Tremez;25.0;988;2025-01-31;receita;Venda Cooperativa;Receita de Trigo Tremez;95211.79
+2024-2025;Soja TMG 7062;50.5;989;2025-02-01;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2788.68
+2024-2025;Milho Safrinha;30.0;990;2024-12-30;receita;Venda Direta;Receita de Milho Safrinha;148331.48
+2024-2025;Soja TMG 7062;50.5;991;2025-01-16;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2886.88
+2024-2025;Trigo Tremez;25.0;992;2025-04-10;despesa;Mao de Obra;Despesa genérica para Mao de Obra;2767.09
+2024-2025;Trigo Tremez;25.0;993;2025-07-23;receita;Venda Cooperativa;Receita de Trigo Tremez;128920.25
+2024-2025;Trigo Tremez;25.0;994;2024-09-11;receita;Venda Direta;Receita de Trigo Tremez;54683.58
+2024-2025;Soja TMG 7062;50.5;995;2025-04-23;despesa;Insumos;Despesa genérica para Insumos;409.68
+2024-2025;Trigo Tremez;25.0;996;2024-11-22;despesa;Impostos;Despesa genérica para Impostos;2592.14
+2024-2025;Trigo Tremez;25.0;997;2025-04-09;despesa;Mao de Obra;Despesa genérica para Mao de Obra;3292.76
+2024-2025;Trigo Tremez;25.0;998;2025-04-30;despesa;Manutencao;Despesa genérica para Manutencao;3256.89
+2024-2025;Milho Safrinha;30.0;999;2025-05-31;despesa;Manutencao;Despesa genérica para Manutencao;4415.18
+2024-2025;Soja TMG 7062;50.5;1000;2025-02-04;despesa;Manutencao;Despesa genérica para Manutencao;3318.46
