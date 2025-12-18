@@ -1,0 +1,57 @@
+# =========================
+# Gerais
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# =========================
+# Visual Studio / C# / WPF
+# =========================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# =========================
+# Python / CustomTkinter
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# =========================
+# Node / Electron / React
+# =========================
+node_modules/
+dist/
+build/
+out/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Electron específicos
+# =========================
+release/
+*.exe
+*.dmg
+*.AppImage
+
+# =========================
+# Arquivos grandes / não versionáveis
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.pdf
